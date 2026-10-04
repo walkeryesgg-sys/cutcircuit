@@ -29,7 +29,7 @@ Read [references/publishing-contract.md](references/publishing-contract.md) befo
 3. Stop on errors. Surface warnings that materially affect the rendered article.
 4. Check the package receipt directory for the returned content hash.
 5. Resolve the cover returned by preflight. A draft without a verified cover is invalid.
-6. Render or preview with the selected WeChat-compatible theme.
+6. Render or preview with the selected WeChat-compatible theme. For WeChat article copy, keep research URLs in the package's `sources/`, not in the upload body. Preserve necessary attribution as plain Chinese text and retain image credits. Unless the user explicitly requests research links, do not upload research hyperlinks, bare URLs, numbered citations, footnotes or reference lists. Disable automatically generated citations with Baoyu's `--no-cite` for rendering, upload and existing-draft updates; the bundled scripts pass it by default.
 7. Deliver through the available WeChat posting integration:
    - Prefer browser automation when no official API credentials are configured.
    - Use API only when credentials are already configured and the user chose it.
@@ -41,7 +41,7 @@ Read [references/publishing-contract.md](references/publishing-contract.md) befo
      python3 scripts/publish_draft.py ARTICLE.md --theme simple --color blue
      ```
 
-8. Verify both the cover preview and the success signal from WeChat. A filled editor or uploaded library image alone is not success.
+8. Verify both the cover preview and the success signal from WeChat. A filled editor or uploaded library image alone is not success. Inspect the actual saved body for automatically reintroduced citation numbers or reference-link lists; fix these before reporting delivery complete.
 9. Write a receipt:
 
    ```bash

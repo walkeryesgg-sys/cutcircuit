@@ -72,6 +72,7 @@ def main() -> int:
         report["summary"],
         "--cover",
         report["cover"],
+        "--no-cite",
         "--submit",
     ]
     if args.profile:

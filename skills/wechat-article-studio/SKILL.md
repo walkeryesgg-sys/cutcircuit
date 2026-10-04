@@ -7,6 +7,14 @@ description: "Create and self-audit complete WeChat content packages: evidence-b
 
 Produce a publishable article package, not a lone Markdown file.
 
+## 公众号正文的来源呈现（用户要求，2026-10-04）
+
+公众号成稿不加入研究引用链接、裸网址、编号引文、上标脚注或文末参考文献列表，避免把文章写成论文。关键事实仍须查证；来源网址、日期、摘录与对应主张另存于文章包的 `sources/`，不要随正文上传。
+
+必要归因用自然中文写出，例如“齐里斯在庭上回忆”或“据《华盛顿邮报》报道”，不在这些文字上附超链接，也不反复报出媒体名。保留事实、引语的作者归属及不确定性；图片必需署名和AI标识照常保留。
+
+交付前按 [writing-style.md](references/writing-style.md) 检查正文与渲染结果。上传、更新草稿和HTML导出须关闭自动引用列表；Baoyu排版使用 `--no-cite`。只有用户另行明确要求附研究链接时才覆盖本规则。
+
 ## Fixed paths
 
 Resolve `<your-vault>` from the user’s configured Obsidian vault or current project. Do not treat the placeholder as a literal path. The MuskKnowledgeLab rules below are an optional house profile; user instructions take precedence.

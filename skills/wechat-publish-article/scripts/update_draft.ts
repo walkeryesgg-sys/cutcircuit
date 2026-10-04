@@ -34,7 +34,7 @@ if (!fs.existsSync(renderer) || !fs.existsSync(cdpModule)) {
   throw new Error("baoyu-post-to-wechat runtime not found; set BAOYU_POST_TO_WECHAT_DIR");
 }
 
-const rendered = spawnSync("bun", [renderer, markdown, "--theme", theme, "--color", color], {
+const rendered = spawnSync("bun", [renderer, markdown, "--theme", theme, "--color", color, "--no-cite"], {
   encoding: "utf8",
 });
 if (rendered.status !== 0) throw new Error(rendered.stderr || "Markdown rendering failed");
