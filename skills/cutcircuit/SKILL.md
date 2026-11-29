@@ -5,6 +5,9 @@ description: Route and orchestrate an evidence-led video workflow across sourcin
 
 # CutCircuit
 
+中文配音的样段和最终混音按此检查。[tts-phrasing](../produce-social-video/references/tts-phrasing.md)
+
+
 Run video work as a quality circuit: **source → cut → score → repair**.
 
 ## Execution contract

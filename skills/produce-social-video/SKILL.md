@@ -5,6 +5,9 @@ description: Discover requirements through a mandatory pre-production interview,
 
 # Produce social video
 
+中文配音在生成样段前核对停连、重心与整体节奏。[tts-phrasing](references/tts-phrasing.md)
+
+
 Create the finished viewing experience, not merely a technically valid MP4.
 
 ## Member original-audio curation

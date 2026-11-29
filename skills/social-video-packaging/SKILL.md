@@ -5,6 +5,9 @@ description: Create evidence-safe, high-retention social-video scripts and platf
 
 # Social Video Packaging
 
+设计公开视频开场、转折、付费延伸及传播复盘时使用。[viewer-response](references/viewer-response.md)
+
+
 Build a publishable package, not a list of generic clickbait variants. Optimize for the chain:
 
 `qualified impression → chosen view → early retention → sustained watch → satisfaction/share`
