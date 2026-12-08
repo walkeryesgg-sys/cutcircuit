@@ -9,6 +9,10 @@ description: Discover requirements through a mandatory pre-production interview,
 
 
 Create the finished viewing experience, not merely a technically valid MP4.
+## 本账号完播率目标（2026-10-28）
+
+硬核火星人公开视频以最终完播率 **>30%** 为优化目标。新稿、结构重做或叙事制作前读[统一目标、持续观看方法与样本](../social-video-packaging/references/completion-over-30.md)：把前30秒证据、中段进展、后段兑现及最可能退出的段落记在现有分镜/执行记录。保留自然语速与类型差异，不强行缩时长或加快配音。无发布数据只能记录目标与未验证，不能保证30%或新增等待上线的生产门禁；不增加重复采访/审批，不扩大局部任务范围。
+
 
 ## Member original-audio curation
 
@@ -82,10 +86,12 @@ Act as the integrated director, researcher, story editor, picture editor, motion
 Pause only when:
 
 - the confirmed subject/input becomes genuinely unavailable;
-- a central factual claim cannot be verified or safely qualified;
+- a material factual discrepancy undermines the central story, remains unsupported after proportionate checking, and cannot be handled within the existing authorization; pause only the affected part, following [the factual-expression policy](../social-video-packaging/references/factual-expression.md);
 - source rights, privacy, or likeness risk is material and unresolved;
 - an action requires payment, account login, publication, or external messaging;
 - two confirmed requirements conflict and materially change the outcome.
+
+Before a factual stop or copy lock, read [自媒体事实与修辞分级](../social-video-packaging/references/factual-expression.md). Continue when the factual basis is sound and the issue is proportionate exaggeration, metaphor, ordinary paraphrase, or a non-material uncertainty. Preserve fluency; do not automatically add corrective overlays or defensive narration.
 
 Record assumptions in the project manifest and continue. Do not turn reversible layout, pacing, music, voice, or transition decisions into approval gates.
 
@@ -141,7 +147,7 @@ Record assumptions in the project manifest and continue. Do not turn reversible 
 Apply these defaults to every `马斯克方法论` / `硬核火星人` episode unless the user explicitly overrides them:
 
 - Use the approved high-definition series intro or its latest approved revision. Do not silently redesign it.
-- Add timed Chinese subtitles for every English source-audio passage. A persistent topic summary, bilingual label, or evidence card does not count as spoken subtitles. Check coverage from the first spoken word through the last.
+- For every English source-audio passage, show the spoken English and its Chinese translation together, timed to the dialogue from the first spoken line through the last. Use the English audio or transcript for the English text. Check both languages in the exported video.
 - Keep the approved orbit-mark plus Chinese-only `硬核火星人` watermark visible and consistent across the main program. Use `assets/hardcore-martian-watermark-zh.svg` in the lower-right safe area; do not add an English watermark line or replace it with an upper-left label.
 - End with the fixed `硬核火星人` brand outro. Do not announce or invent a next episode.
 - Use the approved native Jianying voice (currently `利落男声`) where narration is required; do not substitute a cloned voice without explicit approval.
@@ -220,3 +226,9 @@ Use `scripts/youtube_media.py` to:
 - save thumbnail, source metadata, and a provenance record.
 
 Rank candidates by relevance, authority, visual usefulness, recency when relevant, subtitle availability, resolution, rights risk, and duplication with local assets. Never download a candidate merely because it ranks first.
+
+## 硬核火星人：禁止纯文案幻灯片（2026-10-02用户要求）
+
+本系列代码生成的解释场景禁止用“标题＋段落/要点列表”的纯文字幻灯片。文字淡入、逐字打字、卡片平移或装饰性光效不能替代视觉解释。真实人物、事件与工程素材优先；无法靠实拍解释的关系，用有因果动作的动画、动态图表、流程、时间线或结构演示，让变化本身表达信息。文字只作短标签、数字、来源或同步字幕。
+
+在分镜台账记录每个解释场景的对象、动作、变化与结果，以及为何需要图解；逐场记录纯文字解释时长，本系列目标为0秒。设计图解不能为了凑占比而连续替换真实素材；优先降低不必要的全屏解释段。首轮风险样片必须包含中段最密集的图解，检查正常速度下是否能看懂变化。审片若发现纯文案幻灯片，按P1返修，不能以动画数量或炫酷转场抵消。标题钩子、常规字幕与已批准品牌片尾不计作解释幻灯片。

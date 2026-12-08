@@ -1,4 +1,6 @@
 # Creator learning and optimization loop
+For this user's requests, prioritize external successful-work research and concrete migration under the 2026-10-28 [completion objective](../../social-video-packaging/references/completion-over-30.md). The study-loop experiment suggestions below are optional editorial hypotheses, not a requirement to make the user run blind split tests or wait for analytics. A user-authorized house editing decision may be adopted as an instruction while its retention effect remains unverified; label that distinction explicitly.
+
 
 Use this loop when the user asks CutCircuit to study a creator, deepen its own method, or optimize toward repeated high-quality output.
 

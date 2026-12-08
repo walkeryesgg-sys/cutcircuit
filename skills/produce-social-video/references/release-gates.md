@@ -8,7 +8,7 @@ Block release for:
 - text overflow, clipping, unsafe-area failure, or production labels;
 - interrupted speech or obvious subtitle drift;
 - unintended silence, clipping, or music masking voice;
-- unsupported factual claims presented as fact;
+- materially misleading factual claims presented as fact; apply [自媒体事实与修辞分级](../../social-video-packaging/references/factual-expression.md): proportionate rhetoric, ordinary paraphrase and non-material approximation with a sound factual basis are not factual release blockers;
 - material rights/privacy risk;
 - broken opening or ending.
 - viewer-facing dead air before the fixed outro, including a silent technical-test interval not required by the approved script;

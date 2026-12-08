@@ -58,3 +58,7 @@ Create a contact sheet before the review render and reject the composition when 
 - labels, headlines, and captions create three simultaneous text zones around a speaking subject.
 
 Do not use luminance metrics to override this test. A bright frame can still have poor hierarchy.
+
+## 硬核火星人解释段（2026-10-02）
+
+禁止纯文案幻灯片：标题加段落/要点列表，不能靠淡入、打字或卡片移动变成图解。解释段必须呈现对象、动作、变化、结果；使用动态图表、流程、时间线、结构演示，并及时回到真实素材。纯文字解释目标0秒，发现为P1。
