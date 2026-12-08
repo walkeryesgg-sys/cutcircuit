@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Add a factual-expression policy and evidence-bounded completion goals across video planning, production, packaging, and review.
+- Require bilingual captions for retained English dialogue and reject text-only slide substitutes for visual explanation.
+- Add opt-in browser upload staging for four creator platforms, preserving existing fields and stopping before publication; include offline guardrail tests.
+- Refine Chinese article continuity checks, single-title cover rules, source-declaration defaults, and image-preserving edits.
+
 - Add the member original-audio curation format across routing, production, packaging, and independent review.
 - Specify synchronized bilingual subtitles, source-context preservation, and background/content/significance/reflection publication copy.
 - Accept `member_source_curated` in brief validation while retaining existing program types and paid review requirements.

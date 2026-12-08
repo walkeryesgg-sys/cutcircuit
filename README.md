@@ -66,6 +66,10 @@ Use $cutcircuit to produce this video and run the quality loop.
 
 The downloader only handles material you are authorized to obtain. Download success does not grant reuse rights.
 
+### Upload staging
+
+`social-video-packaging` includes a local manifest validator and opt-in upload staging for WeChat Channels, Douyin, Bilibili, and Xiaohongshu. It requires observed page selectors and an existing authorized browser session, preserves existing fields by default, and stops before publishing or submitting for review. Its offline tests verify guards, not current platform compatibility or successful live uploads. See [the upload-staging guide](skills/social-video-packaging/references/upload-staging.md).
+
 ## Requirements
 
 The core scripts use Python 3 and probe media with FFmpeg/FFprobe. YouTube transfers additionally require yt-dlp. Production may use an installed rendering or editing toolchain selected for the project.
