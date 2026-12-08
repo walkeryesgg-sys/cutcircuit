@@ -5,7 +5,15 @@ description: Evaluate finished self-media and paid-course videos on a 10-point r
 
 # Score social video
 
+验收英文原声视频时，逐条检查英文原话和中文译文是否对应同一段对白，并在导出的成片中抽查两种字幕能否同时清晰阅读。缺任一语言，字幕项不通过。
+
 Judge the delivered viewing experience, not whether the render command succeeded.
+## 本账号完播率审查（2026-10-28）
+
+审查硬核火星人公开视频的叙事/留存时，读[完播率>30%目标、样本与证据边界](../social-video-packaging/references/completion-over-30.md)。分别记录目标、实际审查覆盖与后台实测；没有后台数据不宣布达标、不生成预测百分比，也不因未来数据缺失单独否决制作。以具体台词/时间码检查5秒后承接、中段进展与结尾延长，不能用结构齐全或自评分证明观看欲望。原有实听、完整观看和独立评分门禁不变。
+
+
+Before classifying a factual defect, read [自媒体事实与修辞分级](../social-video-packaging/references/factual-expression.md). Evaluate the meaning an ordinary viewer takes from the full context. Proportionate exaggeration, metaphor, paraphrase and non-material approximation on a sound factual basis are not factual fatal gates; a factual rejection must identify the line, evidence and materially misleading meaning.
 
 
 For `member_source_curated` (会员原声精选), read [the type contract](../produce-social-video/references/member-source-curated.md). Evaluate original-audio continuity, source/context fidelity, accessible subtitles, picture/slide readability and the four required publication explanations. Do not penalize absence of Chinese narration, fixed reversals or music when the brief explicitly chooses none. Preserve all relevant fatal gates, paid >=9.5 threshold and full linear watch.
@@ -72,3 +80,7 @@ Set `passed` to true only when the score reaches the requested target, no fatal 
 - Modern self-media pacing does not mean meaningless cuts, exaggerated claims, or constant sensory overload.
 - Taste is judged by coherence, restraint, evidence, emotional accuracy, and brand distinctiveness.
 - Reward a shot only when it adds information, emotion, proof, or narrative movement.
+
+## 硬核火星人纯文字场景门禁
+
+对本系列逐场检查代码生成的解释段：若画面仅有标题、段落或要点列表，即使有淡入、打字、卡片平移或装饰性光效，仍判P1。要求对象动作、数据变化、流程或结构关系实际承载解释；短标签与同步字幕可保留。报告纯文字解释总秒数（目标0）、问题时间码及有效图解的对象→动作→变化→结果。正常速度检查可理解性，不能仅凭静帧、动画数量或技术检查通过此门禁。普通标题钩子、字幕与已批准品牌片尾不计。
