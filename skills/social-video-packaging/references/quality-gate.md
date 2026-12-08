@@ -1,6 +1,10 @@
 # Unified package quality gate
+For 硬核火星人 public-video narration/body retention review, also apply [the >30% completion objective](completion-over-30.md). Cite the exact opening evidence, middle progression, promise payoff and ending stop point; identify the weakest continuation reason and repair structural failures before word polishing. Track target, craft evidence and post-publication measurement separately; no analytics means unverified actual completion, not a manufactured prediction. Cover-only work does not trigger a whole-video audit.
+
 
 Use this gate before recommending any final title, description, script, or cover system. Score the actual package, not the intention behind it.
+
+Before factual rejection, apply [自媒体事实与修辞分级](factual-expression.md). Judge meaning in context: proportionate exaggeration, metaphor, spoken shorthand and non-material approximation with a sound factual basis are allowed. Do not force defensive caveats or correction captions into fluent narration.
 
 ## Fatal gates
 

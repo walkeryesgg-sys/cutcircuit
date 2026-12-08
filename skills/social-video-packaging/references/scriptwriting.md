@@ -1,4 +1,6 @@
 # High-retention narration
+For this account's public videos, read [the >30% completion goal and sampled-video lessons](completion-over-30.md) before outlining or a retention rewrite. Use the four-part framework diagnostically; scenes, attempts and consequential choices can advance the same question without a new concept or explicit reversal on a fixed clock. Keep useful connective language and earned emotion.
+
 
 ## Contents
 

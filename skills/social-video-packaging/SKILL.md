@@ -4,6 +4,10 @@ description: Create evidence-safe, high-retention social-video scripts and platf
 ---
 
 # Social Video Packaging
+## 本账号完播目标与持续观看（2026-10-28）
+
+硬核火星人公开视频以最终完播率 **>30%** 为优化目标。写稿、结构审查、制作或完播诊断时，先读[目标、执行方法与外部样本](references/completion-over-30.md)。目标不等于平台推荐门槛，也不等于发布前已证明达标；没有后台数据写“实测未验证”。重点检查5秒后的证据承接、同一问题的持续进展、中后段取舍与自然收束，不强制固定秒数反转或新概念。此分支不扩展已有视频仅出封面/发布信息的最小范围。
+
 
 设计公开视频开场、转折、付费延伸及传播复盘时使用。[viewer-response](references/viewer-response.md)
 
@@ -13,6 +17,8 @@ Build a publishable package, not a list of generic clickbait variants. Optimize 
 `qualified impression → chosen view → early retention → sustained watch → satisfaction/share`
 
 Treat the title, cover, first seconds, and description as one promise. Never improve clicks by making the promise less accurate.
+
+For factual review and before rejecting dramatic wording, read [自媒体事实与修辞分级](references/factual-expression.md). Preserve proportionate exaggeration, metaphor and fluent spoken shorthand when the factual basis is sound. Evaluate substantive meaning in context rather than demanding literal, word-for-word source equivalence; record non-material doubts without stopping production or automatically adding corrective explanations.
 
 ## Member original-audio selections
 
@@ -107,3 +113,9 @@ For the MuskKnowledgeLab workspace, default to `07 Production/<content-name>/`. 
 - Read [covers.md](references/covers.md) whenever cover concepts or images are requested.
 - Read [quality-gate.md](references/quality-gate.md) before recommending a final package.
 - Read [output-template.md](references/output-template.md) before producing a complete multi-platform package.
+
+## Explicitly requested upload staging
+
+When the user explicitly asks to upload videos to 视频号、抖音、B站 or 小红书, read [upload-staging.md](references/upload-staging.md). Use `scripts/stage_video_uploads.py` to validate local assets and, only with explicit execution, stage uploads and metadata in an existing logged-in browser. Preserve existing fields and cover choices. Stop before publication or submission for review when the user will publish manually. Copy/cover preparation alone does not authorize browser actions. If the user cancels uploads or has already uploaded, finish only local scripts and records; do not reconnect to upload pages.
+
+The script requires current-page selectors and visible completion evidence. Offline tests do not verify platform uploads, persistence, crop correctness, or actual audiovisual review; report those separately.
