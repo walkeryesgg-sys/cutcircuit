@@ -7,8 +7,16 @@ description: Route and orchestrate an evidence-led video workflow across sourcin
 
 中文配音的样段和最终混音按此检查。[tts-phrasing](../produce-social-video/references/tts-phrasing.md)
 
+所有保留英文原声的视频，制作和验收均按中英双语字幕交付，覆盖每一段英文对白。
+
 
 Run video work as a quality circuit: **source → cut → score → repair**.
+## 硬核火星人完播优化（2026-10-28）
+
+本账号公开视频目标为最终完播率 **>30%**。规划、写稿、结构性剪辑和完播诊断先读[统一目标与样本参考](../social-video-packaging/references/completion-over-30.md)，并要求制作与评分沿用同一证据边界。优先改进5秒之后的持续观看，不机械套用15秒揭晓、定时反转或新增概念配额。后台目标与发布前制作验收分开，不能为验证未来指标阻止已授权制作；局部与封面任务仍按原范围执行。
+
+
+Before a factual pause or factual release rejection, apply [自媒体事实与修辞分级](../social-video-packaging/references/factual-expression.md). A sound factual basis permits proportionate exaggeration, metaphor and spoken shorthand; continue with non-material uncertainties recorded. Only an unresolved material discrepancy that undermines the central story and cannot be handled within authorization pauses the affected work. Do not automatically turn research notes into corrective captions or interrupt the narration.
 
 ## Execution contract
 
@@ -42,8 +50,8 @@ Do not attribute quality to a model label. Re-evaluate capabilities with observa
    For this user's future videos (2026-09-09 preference), plan approximately five minutes including the outro; do not inherit the superseded ten-minute default. For business lessons or “流水账 / 记不住” feedback, require the producer's `references/five-minute-focus-and-recall.md`: lock one question, one takeaway, a necessary causal chain, and an explicit cut list before TTS. Information rewards may deepen the same model; they are not a quota of new concepts. Record a cold-reader's actual retelling/application, distinguishing model review from human feedback; generated answer keys and technical scores do not prove human recall.
 4. Execute the approved argument, evidence, script, media, narration, captions, edit, sound, motion, and delivery identity. If a material change becomes necessary, revise the plan, identify the changed sections, and obtain approval before continuing that scope. For programmed camera or graphic motion, require the producer to load `references/motion-craft.md` and build one seek-safe labeled timeline instead of disconnected delayed animations.
    For member originals and evidence-led lessons, require an explicit editorial-contribution pass: after the primary evidence, the script must add the program's own labeled interpretation, decision rule, boundary, or consequence. A sequence that only paraphrases the source, lists facts, or restates a framework without taking an evidence-bounded position fails the script gate.
-   Require a retention-and-learning ledger for every narration beat: `viewer question → new reward → usable rule/example → next open loop → visual proof`. Deliver an initial useful answer within the first 15 seconds, then add a new fact, mechanism, misconception correction, worked example, decision rule, or executable action every 15–30 seconds. Delete mood-only bridges and repeated conclusions. By the end, a target viewer must be able to restate the method and apply it to one real task without rewatching.
-   For WeChat Channels, optimize for silent autoplay, friend recommendations, forwarding, and paid-value perception: the first frame needs a recognizable subject; the first three seconds need a concrete conflict, abnormal consequence, or costly mistake; the first 15 seconds must state both the payoff and the first answer. Use natural spoken Chinese rather than lecture introductions, official phrasing, or generic hype. Treat retention as earned information progress, not faster cutting.
+   Require a retention-and-learning ledger for every narration beat: `viewer question → new reward → usable rule/example → next open loop → visual proof`. Begin paying off the promise early through concrete evidence, action or conflict. Use 15–30-second windows to diagnose meaningful progress in the same story or model, not to force an answer deadline, a new concept, or a reversal quota. Delete mood-only bridges and repeated conclusions. By the end, a target viewer must be able to restate the method and apply it to one real task without rewatching.
+   For WeChat Channels, optimize for silent autoplay, friend recommendations, forwarding, and paid-value perception: the first frame needs a recognizable subject; the first three seconds need a concrete conflict, abnormal consequence, or costly mistake; the early beats must establish a viewing reason and begin delivering concrete clues, action or conflict; the final answer may arrive later when the buildup progresses. Use natural spoken Chinese rather than lecture introductions, official phrasing, or generic hype. Treat retention as earned information progress, not faster cutting.
    For member originals, do not force a public-video profile CTA. End by resolving the opening promise with one memorable, operational conclusion.
 5. If YouTube material is required, use `$youtube-research-downloader` for the authorized transfer and verification. Record provenance and reuse-rights assumptions.
 6. Produce and inspect a contact sheet before the review render. Reject slide-like source presentation, unjustified top captions, decorative footage insets, low-contrast watermarks, off-topic filler, distorted aspect ratios, and repeated motifs. Build a shot-usage ledger keyed by source file plus source-time range; flag every repeated range and every near-duplicate composition. A repeated shot is allowed only when the recurrence has a stated editorial purpose, and the same signature/brand shot must not be spent in the body if it is reserved for the ending. Then render the compact risk reel required by `references/iteration-budget.md`; it must cover the opening, representative evidence, densest explanation/caption state, one source↔narration seam, and the branded ending.
@@ -63,7 +71,7 @@ Do not attribute quality to a model label. Re-evaluate capabilities with observa
    Require the producer to run `references/regression-lessons.md` after every repair so a local fix cannot reintroduce a previously eliminated opening, audio, picture, sequencing, or ending defect.
 9. For narration, listen to the first complete sentence and every generated segment start/end from the rendered candidate. Any stray note, prompt residue, click, breath fragment, duplicated phoneme, or provider mismatch blocks release; ASR/text equality alone cannot pass this gate.
 10. Hand the candidate to `$score-social-video`. Treat its fatal gates and score caps as independent release constraints.
-    For self-media and paid lessons, add a viewer-value audit before scoring: sample every 30 seconds and record what new knowledge or usable skill was earned; test whether the title/cover/opening promise has already begun paying off by 15 seconds; and answer `会不会停下、会不会看完、学到了什么、为什么值得互动或付费`. Any 45-second span without a new information reward caps the candidate below paid-grade until rewritten or recut.
+    For self-media and paid lessons, add a viewer-value audit before scoring: sample every 30 seconds and record what new knowledge or usable skill was earned; test whether the title/cover/opening promise has already begun paying off by 15 seconds; and answer `会不会停下、会不会看完、学到了什么、为什么值得互动或付费`. For paid explanatory lessons, a 45-second span with neither meaningful information/story progress nor a documented purposeful hold requires structural repair before paid-grade review; deepening the same model counts as progress.
 11. Repair every P0 issue. Repair P1 issues while the target remains unmet. Re-render every affected segment and rescore the assembled candidate.
 12. Permit at most three user-visible review rounds total: (1) risk reel/design lock, (2) first full candidate, and (3) bounded local repair. The independent scorer may run internally as often as needed before a user-visible round, but it may not conceal a structural redesign. Never lower the target or weaken a gate to make a candidate pass.
 13. If round 2 reveals broad visual direction, asset-family, voice, caption-system, or brand-ending rejection, classify it as a failed preflight, return to the risk reel once, and record why the gate failed. Do not accumulate V4–V9 full renders as the normal workflow.
@@ -88,3 +96,7 @@ Keep production, evaluation, and downloading as separate skills even when they r
 - The downloader owns transfer integrity and access safety; a successful download does not establish reuse rights.
 
 Make the user coordinate none of these roles. Surface outcomes, approvals, material risks, and the final evidence-backed verdict.
+
+## 本系列视觉门禁：拒绝文案幻灯片
+
+硬核火星人视频遵循produce-social-video中的2026-10-02用户规则：代码生成段必须用对象动作、动态图表或机制演示承载解释，禁止标题加段落/要点列表的纯文字幻灯片。审核分镜与中段风险样片；文字淡入、打字、卡片移动及装饰光效不能算有效图解。发现后按P1退回视觉设计，降低无必要的全屏解释占比并优先用真实素材。
