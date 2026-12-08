@@ -15,6 +15,18 @@ Produce a publishable article package, not a lone Markdown file.
 
 交付前按 [writing-style.md](references/writing-style.md) 检查正文与渲染结果。上传、更新草稿和HTML导出须关闭自动引用列表；Baoyu排版使用 `--no-cite`。只有用户另行明确要求附研究链接时才覆盖本规则。
 
+## 插图出处的展示与修改范围（用户纠正，2026-10-31）
+
+用户要求文章不展示摄影署名、出处和许可链接。来源、作者、许可与处理记录保留内部sources台账。
+
+**编辑已有文章时，删除署名/出处/许可链接，只授权修改这些文字和链接。必须保留原图片、图片数量、顺序、裁切和布局；不得擅自替换、删除、重绘图片，或把真人照片换成AI图。** 用户明确要求换图时才执行换图。对文章正文的事实归因也不因这项图注要求而删除。
+
+若已选素材有明确公开署名条件，说明具体冲突，保留图片并等待用户选择可行处理；不能用“合规”“许可”作为自动扩大修改范围的理由，也不将内部台账声称为公开署名的替代。首次选图时可优先使用兼容无公开署名展示的素材，不能将此选图偏好用于擅自改变既有稿件。
+
+已知失败案例：币安/CZ与Musk文章，用户只要求去掉出处，助手却撤下两张真人照片、换成原创概念图。此为越界修改，即使新图无署名义务、草稿保存通过，也判FAIL。用户已表示这期自行发布且不用再改，禁止对本篇进行补改、回滚或后台操作。
+
+本条覆盖之前“去出处遇到需署名素材就自动换图”的错误规则。
+
 ## Fixed paths
 
 Resolve `<your-vault>` from the user’s configured Obsidian vault or current project. Do not treat the placeholder as a literal path. The MuskKnowledgeLab rules below are an optional house profile; user instructions take precedence.
@@ -118,8 +130,9 @@ Use this narrative progression when it fits the source:
 - Translate one key mechanism into one memorable, accurate image or analogy,
   then support it with concrete evidence. Do not substitute a slogan or a
   metaphor for causality.
-- End with an earned, shareable judgment rule—what a founder, operator, or
-  researcher should look for next—rather than a generic inspirational lesson.
+- Close on an earned judgment connected to the event or decision. Do not force
+  an exercise or advice list onto a person-led story; use practical next steps
+  when the article has established that reader promise.
 
 ### Required package fields for this column
 
@@ -171,6 +184,7 @@ For every WeChat article, read [engagement-and-revenue-loop.md](references/engag
    - `--text title-only`
    - exact cover line, not the full article title.
 10. Save the prompt and bitmap with unique Chinese article names.
+    Generate the cover directly as a raster image (PNG by default). Do not create SVG source files, SVG intermediates, or companion SVG exports unless the user explicitly requests vector output. See the output-format rule in cover-rules.md.
 11. Update article frontmatter with the final metadata and relative cover path.
 12. Run the content quality loop in [content-quality-gate.md](references/content-quality-gate.md):
    - perform the compliance gate first;
@@ -185,6 +199,14 @@ For every WeChat article, read [engagement-and-revenue-loop.md](references/engag
     passing self-check is invalid.
 15. Report paths, final score, revision count, remaining risks, and validation
 result. Do not publish unless explicitly asked.
+
+## 避免逐句解释常识（用户反馈，2026-10-07）
+
+写作与Humanizer编辑都须检查“事实／判断后再补一句常识解释”的习惯。读者已经明白的信息直接往下写；保留会改变理解的机制、范围和不确定性，并尽量写入事实原句。具体反例及删句判断见 [writing-style.md](references/writing-style.md#避免一句事实一句解释)。交付前按内容质量闸门检查；用户已退回的这类解释不能因自评分高而视为通过。
+
+## 读者视角门禁（交付与上传前强制）
+
+新写、改写和局部润色均须在Humanizer后执行[content-quality-gate.md的读者视角与连续阅读门禁](references/content-quality-gate.md)，并阅读[writing-style.md的规则与用户退回样例](references/writing-style.md)。逐段通读整篇及结尾的前后承接，记录当前正文哈希、开中末原句证据、失败与实际修复、事实保真结果。向委托者解释材料、重复纠偏、人物稿末尾突然授课、无依据补心理或衔接断裂，任一实质问题未修复即FAIL；缺少检查为UNVERIFIED，不得以总分或包验证VALID覆盖。实质修改后重检。教程与明确要求的实用指南不机械受“结尾不能建议”约束。
 
 ## Chinese-native editorial gate
 
@@ -335,15 +357,9 @@ Rules:
 
 ## Open-ended series identity
 
-For recurring columns, use three visual levels:
+公众号封面只保留一句突出、清晰的标题文案（用户2026-10-14明确要求）。画面中不添加栏目名、期号、作者名、日期、署名、来源、许可说明、AI排版说明、网址、角标或其他解释文字；即使字号很小，也属于多余文字。该要求覆盖此前封面三层栏目文字的规范。必要署名、许可与改动记录放在配套发布信息、适当图注或资产元数据中，不占封面画面；素材许可要求必须在图内署名时，改选允许将署名置于配套信息的素材。
 
-- small master label: `马斯克原典精读`;
-- large variable cover line: article-specific 4–10 characters;
-- small topic sequence: `{topic} · {NN}`.
-
-Never show a fixed total such as `01/05`. Numbering is open-ended so new
-articles can continue as `06`, `07`, and so on. Reset numbering only when a new
-topic begins. Keep internal `archive_id` stable even if public titles change.
+系列名、专题和开放式期号仅在文章与发布元数据中维护，封面不显示。Keep internal `archive_id` stable even if public titles change.
 
 ## Quality gates
 
@@ -366,7 +382,7 @@ Do not call the package complete unless:
   official source;
 - copyrighted clips, subtitles, images and quotations have a documented source
   and usage-risk note;
-- materially AI-generated or AI-synthesized media has the required declaration.
+- WeChat article source declarations default to “无需声明” per the user's 2026-10-10 instruction; image-text posts may be labeled “内容由AI生成”. Check the actual saved setting using the publishing skill; retain necessary asset attribution separately.
 
 ## Supporting skills
 
