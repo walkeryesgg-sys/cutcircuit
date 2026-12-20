@@ -40,6 +40,14 @@ Never stretch artwork between ratios. Recompose from the master assets while pre
 
 ## 3. Composition rules
 
+### 硬核火星人：全屏照片的统一封面
+
+For this account, use a full-bleed photograph across the entire canvas. Overlay the headline directly on the photo; never separate the photo and title into upper/lower panels, append a cream title strip, or add a blank text area. Use a subtle local gradient or shadow for contrast while retaining photographic detail. Keep the same font, headline hierarchy, color treatment, and photo-led style across ratios and releases unless the user requests a change.
+
+When named people are required, show their recognizable faces together with complete heads and safe margins. For Musk and Shivon Zilis, use a verified real photo of both and preserve their identity, expression, pose, and event context. Do not imply that someone else's wedding was their wedding. A suitable reference photo must be inspected before editing.
+
+Acceptance includes inspecting every final export and a mobile-size preview: photo reaches every edge; no separated title panel; required faces remain visible; headline is readable and accurate; all ratios share the same style. A generic aesthetic score cannot override these explicit user requirements.
+
 - Keep the focal subject recognizable at small-card size.
 - Use real imagery when credibility and evidence matter; label concepts/renders when ambiguity is possible.
 - Prefer 2–8 Chinese characters for cover copy; exceed only when the phrase remains instantly readable.
@@ -75,6 +83,8 @@ Never stretch artwork between ratios. Recompose from the master assets while pre
 ## 5. Legibility and safety checks
 
 For every ratio:
+
+Use [the revision policy](../../cutcircuit/references/efficient-revisions.md) to batch generation and actual-export/mobile checks. An existing approved promise does not need new hook research for a visual-only change. Inspect all corners for unwanted third-party channel/stock watermarks and old text; check the account brand separately. Keep source records and any legally required attribution, or use suitable alternative source media.
 
 1. View at actual small-card size.
 2. Convert mentally or physically to grayscale; verify hierarchy survives.

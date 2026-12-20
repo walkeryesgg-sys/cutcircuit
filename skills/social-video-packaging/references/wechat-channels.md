@@ -114,7 +114,7 @@ Treat cover and first frame as separate assets even if they use the same source 
 
 ## 6. Script and social value
 
-Use the general `hook → surprise → reversal → elevation` structure, but make the elevation socially transferable.
+For public character/dream narratives, use [narrative-loop.md](narrative-loop.md) and [narrative-calibration.md](narrative-calibration.md). Choose a structure that fits the actual story; do not require a four-part sequence, a fixed number of reversals or a knowledge lesson. Social value can be understanding, emotional identification or a future the viewer wants to share.
 
 Use 15–30 seconds as a pacing diagnostic, not a mechanical answer deadline. Reward attention through a developing scene, action, or consequential choice, or through at least one of:
 
@@ -122,7 +122,9 @@ Use 15–30 seconds as a pacing diagnostic, not a mechanical answer deadline. Re
 - a visualizable comparison;
 - a mechanism explanation;
 - a correction of the viewer's likely assumption;
-- a consequence the viewer can retell.
+- a consequence the viewer can retell;
+- a concrete action or cost that deepens identification with the person;
+- an earned image of the future that gives earlier engineering details emotional meaning.
 
 Before the ending, formulate the **forwardable sentence**: the one idea a viewer could repeat to a colleague or friend. Earn it through evidence before stating it. For “硬核火星人”, connect present engineering to a civilization-scale future through an explicit causal bridge; label account interpretation separately from official project purpose.
 
@@ -134,7 +136,7 @@ Do not mistake generic inspiration for shareability. “未来已来” is weak;
 - Add the central takeaway and necessary attribution/boundary in compact form.
 - Use only topic terms that classify the actual content. Avoid a tag wall.
 - A discussion prompt should invite a real judgment, not “你怎么看”.
-- For public-facing 硬核火星人 videos, design one real disagreement or decision tradeoff and formulate the closing prompt around the criterion that separates the two sides. Where relevant, represent both Musk supporters' strongest case and skeptics' strongest case before asking for judgment.
+- Use a disagreement or decision tradeoff when the story contains one and discussing it serves the audience. Public character/dream narratives do not require opposing camps or a closing debate; earned identification, encouragement and anticipation can carry sharing value.
 - Conflict must come from verified facts, attributed positions, feasibility, cost, timing, risk, or values. Do not invent opponents, distort either side, or conceal a known answer to bait corrections.
 - Prefer a natural social action: “如果你身边有人也在关注算力瓶颈，这条值得和他讨论。” Use sparingly and only when it fits.
 - Avoid coercive or transactional engagement bait, fake benefits, forced sharing, and repeated “点赞转发关注” commands.

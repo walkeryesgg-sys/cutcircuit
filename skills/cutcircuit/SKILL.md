@@ -5,20 +5,34 @@ description: Route and orchestrate an evidence-led video workflow across sourcin
 
 # CutCircuit
 
-中文配音的样段和最终混音按此检查。[tts-phrasing](../produce-social-video/references/tts-phrasing.md)
+**硬核火星人公开视频 P0 是让陌生观众停下、看得爽、想看完并主动传播，争取平台推荐、破圈和爆款。** 按[公开创作与原稿权限](../social-video-packaging/references/breakout.md)决策。先区分用户交稿、授权创作和课程。交稿配片先锁原文和改动权限。局部修改沿用已验收的未变部分。
+
+硬核火星人公开作品执行[创作禁例](../social-video-packaging/references/negative-cases.md)。创作按相关条款避错，独立盲审在初判后对照。明确命中须修复复核，局部任务不扩项。
+
 
 所有保留英文原声的视频，制作和验收均按中英双语字幕交付，覆盖每一段英文对白。
 
+中文 TTS 的样段与最终混音按[停连与重心](../produce-social-video/references/tts-phrasing.md)核对。
 
-Run video work as a quality circuit: **source → cut → score → repair**.
+公开新片依次决定选题去留、独立审稿、[核验实际文件](../produce-social-video/references/public-preflight.md)、试剪、审片、返工或撤回。
 ## 硬核火星人完播优化（2026-10-28）
 
-本账号公开视频目标为最终完播率 **>30%**。规划、写稿、结构性剪辑和完播诊断先读[统一目标与样本参考](../social-video-packaging/references/completion-over-30.md)，并要求制作与评分沿用同一证据边界。优先改进5秒之后的持续观看，不机械套用15秒揭晓、定时反转或新增概念配额。后台目标与发布前制作验收分开，不能为验证未来指标阻止已授权制作；局部与封面任务仍按原范围执行。
+按片型和时长诊断持续观看。规划、写稿、结构性剪辑和完播诊断先读[分片型目标与样本参考](../social-video-packaging/references/completion-over-30.md)，并要求制作与评分沿用同一证据边界。优先改进5秒之后的持续观看，不机械套用15秒揭晓、定时反转或新增概念配额。后台目标与发布前制作验收分开，不能为验证未来指标阻止已授权制作；局部与封面任务仍按原范围执行。
 
 
 Before a factual pause or factual release rejection, apply [自媒体事实与修辞分级](../social-video-packaging/references/factual-expression.md). A sound factual basis permits proportionate exaggeration, metaphor and spoken shorthand; continue with non-material uncertainties recorded. Only an unresolved material discrepancy that undermines the central story and cannot be handled within authorization pauses the affected work. Do not automatically turn research notes into corrective captions or interrupt the narration.
 
+## 本账号常用配乐
+
+选曲或复用本账号音乐前读[常用配乐与版本登记](references/house-music-library.md)。外星人访谈配乐A已永久停用。可选Bloody Mary（AYLIS）与StarSky（绪尘·抖音热播版）。当前用户指定优先，不静默混换同名版本。
+
 ## Execution contract
+
+For an existing-video edit or continuation, first read [references/efficient-revisions.md](references/efficient-revisions.md). Choose the smallest workflow that covers the actual change; reuse valid evidence and rerender only affected segments. This scopes execution, not release standards: missing checks remain unverified, and a changed master never inherits a passing score automatically.
+
+Apply that policy before launching production or review: cover/title-only work routes to packaging, source/render/scan evidence is shared rather than regenerated per role, and independent review receives only the changed scope plus necessary context. Once required checks and delivery files are complete, deliver immediately; do not add optional audits or reports. No fixed minimum review duration applies.
+
+For an authorized narration-led video using supplied copy or a specified opening action, read [references/first-delivery-production.md](references/first-delivery-production.md). It records the 2026-10-11 user-accepted first delivery: resolve the decisive source window before assembling the film, build from measured native speech, preserve existing brand assets, and repair internally before the first complete handoff. Apply its decision criteria, not its episode-specific music, durations or imagery.
 
 Read [references/verified-production.md](references/verified-production.md) for a rebuild, native-TTS replacement, or premium target. It defines executable checks for the shared clock, caption ownership, speech gaps, semantic shot bindings, and candidate-specific review evidence.
 
@@ -30,9 +44,15 @@ Do not attribute quality to a model label. Re-evaluate capabilities with observa
 
 ## Route the request
 
+- 仅写口播、标题、封面或发布文案，按 [文案与包装](../social-video-packaging/SKILL.md) 的对应范围处理，不启动视频生产。
+- 从访谈、演讲等原片选段用 [原声切片](../local-video-clips/SKILL.md)。中长篇悬念解说的声音与证据编排用 [长篇解说剪辑](../longform-evidence-edit/SKILL.md)。两者的成片仍走适用的制作和独立审片流程，选段任务到选段为止。
+
+- For this user's 9:16 member videos, require the producer to read [member-portrait-design.md](../produce-social-video/references/member-portrait-design.md) before production: plan about three accessible, evidence-grounded takeaways and their time ranges first, then apply the established portrait layout. This is the approved portrait exception to generic footage-fills-frame advice; preserve the actual source aspect ratio and all program-specific audio/review requirements.
+
 - For paid original-audio curated talks/interviews (会员原声精选), use `program_type: member_source_curated` and `edit_model: source_led`; require the producer to read [member-source-curated.md](../produce-social-video/references/member-source-curated.md). Its scoped rules take precedence over generic narration, per-chapter voiced analysis, compulsory music and fixed retention templates; preserve independent paid-grade review. Require publication copy covering background, selected content, significance and a concrete viewer reflection.
 
 - For a new video or substantial revision, read and follow `$produce-social-video`.
+- For a localized edit to an existing video, use `efficient-revisions.md` and the relevant production references. Do not restart the interview, full pre-production plan, sourcing, TTS, or risk reel for unchanged work. Invoke the scorer for the affected criteria when independent review is required; distinguish a delta review from a new whole-video release verdict.
 - When the approved treatment is full-screen source footage alternating narration with original-audio evidence, require `$produce-social-video` to load its source-led commentary template.
 - When the approved treatment is a 25–60 second public short built around one person's visible waiting, silence, or micro-reaction during a verified high-stakes event, classify it as `public_story + character_pressure_moment` and require `$produce-social-video` to load `character-pressure-moment-short.md`.
 - For an existing MP4 or MOV that only needs evaluation, read and follow `$score-social-video`.
@@ -41,17 +61,18 @@ Do not attribute quality to a model label. Re-evaluate capabilities with observa
 
 ## Run the production circuit
 
-1. Use `$produce-social-video` to interview the user, deliver a complete pre-production plan, and obtain explicit approval of that exact plan version. The plan must include the script, narrative structure, beat sheet, shot list, storyboard, audio/caption plan, asset plan, risks, deliverables, and acceptance criteria. Do not begin media acquisition, voice generation, editing, animation, or rendering before approval.
+1. After editorial selection, use `$produce-social-video` to resolve missing essentials and write the plan. Honor delegated selection and production without asking again. If the user reserved plan sign-off, obtain it. The plan must include the script, narrative structure, beat sheet, shot list, storyboard, audio/caption plan, asset plan, risks, deliverables, and acceptance criteria. Require both authorization and editorial clearance before production. Research and authorized internal tests remain separate.
 2. For `硬核火星人`, classify both `program_type` (`member_original`, `member_source_curated`, `public_story`, or `custom`) and `edit_model` (`source_led`, `narration_led_montage`, or `hybrid_evidence_lesson`). Never infer member rules from editing appearance alone.
    When the episode belongs to `马斯克商业解读`, require `$produce-social-video` to load its Musk-business member template. This is a distinct paid explanatory format, not a generic Musk montage or a slide deck.
 3. Before composing frames, require `$produce-social-video` to read `references/visual-hierarchy.md`, assign every beat to `watch` or `understand`, and preserve footage-first hierarchy.
+   分镜或局部改镜涉及镜头衔接、数据图解、界面操作、程序动效时，先读[动效选用与实拍衔接](references/motion-prompt.md)。按镜头任务主动检索 Motion Prompt，并与保留原镜或直接切镜比较。将选择交给制作环节沿用，无需为每个镜头套效果。
    Require the producer to read `references/iteration-budget.md` and treat two review rounds plus one bounded repair round as the production budget. A full-length render is not an acceptable discovery tool for unresolved creative direction, asset fitness, voice provenance, caption segmentation, or brand identity.
-   For self-media and paid lessons, also lock a distribution-and-learning contract before scripting: state the concrete audience problem, the skill or decision rule the viewer can use immediately, the opening promise, and the reason the lesson is worth finishing or paying for. “干货”“深度” and topic importance are not viewer benefits.
-   For this user's future videos (2026-09-09 preference), plan approximately five minutes including the outro; do not inherit the superseded ten-minute default. For business lessons or “流水账 / 记不住” feedback, require the producer's `references/five-minute-focus-and-recall.md`: lock one question, one takeaway, a necessary causal chain, and an explicit cut list before TTS. Information rewards may deepen the same model; they are not a quota of new concepts. Record a cold-reader's actual retelling/application, distinguishing model review from human feedback; generated answer keys and technical scores do not prove human recall.
-4. Execute the approved argument, evidence, script, media, narration, captions, edit, sound, motion, and delivery identity. If a material change becomes necessary, revise the plan, identify the changed sections, and obtain approval before continuing that scope. For programmed camera or graphic motion, require the producer to load `references/motion-craft.md` and build one seek-safe labeled timeline instead of disconnected delayed animations.
+   公开视频先找陌生人愿意停下的真实一幕。比较首句到第一处兑现和最弱转场，点出哪里让人意外、痛快或动情，谁会想转给谁。原稿配片比较画面和听感。教学型课程另定学员问题、可应用的方法与付费价值。
+   公开故事长短服从观看体验。“流水账”先查观众想追的事情在哪里被资料打断。只有商业课程或明确约定五分钟的教学任务使用 [五分钟取舍与记忆](../produce-social-video/references/five-minute-focus-and-recall.md)。
+4. For public_story, run the [copy and editorial preflight](../produce-social-video/references/public-preflight.md) against the actual narration before TTS. Execute the approved argument, evidence, script, media, narration, captions, edit, sound, motion, and delivery identity. If a material change becomes necessary, revise the plan, identify the changed sections, and seek approval only for changes beyond current authorization. For programmed camera or graphic motion, require the producer to load `references/motion-craft.md` and build one seek-safe labeled timeline instead of disconnected delayed animations.
    For member originals and evidence-led lessons, require an explicit editorial-contribution pass: after the primary evidence, the script must add the program's own labeled interpretation, decision rule, boundary, or consequence. A sequence that only paraphrases the source, lists facts, or restates a framework without taking an evidence-bounded position fails the script gate.
-   Require a retention-and-learning ledger for every narration beat: `viewer question → new reward → usable rule/example → next open loop → visual proof`. Begin paying off the promise early through concrete evidence, action or conflict. Use 15–30-second windows to diagnose meaningful progress in the same story or model, not to force an answer deadline, a new concept, or a reversal quota. Delete mood-only bridges and repeated conclusions. By the end, a target viewer must be able to restate the method and apply it to one real task without rewatching.
-   For WeChat Channels, optimize for silent autoplay, friend recommendations, forwarding, and paid-value perception: the first frame needs a recognizable subject; the first three seconds need a concrete conflict, abnormal consequence, or costly mistake; the early beats must establish a viewing reason and begin delivering concrete clues, action or conflict; the final answer may arrive later when the buildup progresses. Use natural spoken Chinese rather than lecture introductions, official phrasing, or generic hype. Treat retention as earned information progress, not faster cutting.
+   公开创作按实际情节诊断，允许幽默、等待、冲突、反应和情绪余韵推进，不规定知识增量与反转频次。课程检查学习进展、案例、方法适用范围及复述应用。
+   视频号分别检查静音首屏、声音打开后的第一句、朋友转发卡片和收到后继续看的理由。按实际题材选择最抓人的冲突、异常、反应或结果，别用长背景重新开场。不得把创作假设写成平台权重。
    For member originals, do not force a public-video profile CTA. End by resolving the opening promise with one memorable, operational conclusion.
 5. If YouTube material is required, use `$youtube-research-downloader` for the authorized transfer and verification. Record provenance and reuse-rights assumptions.
 6. Produce and inspect a contact sheet before the review render. Reject slide-like source presentation, unjustified top captions, decorative footage insets, low-contrast watermarks, off-topic filler, distorted aspect ratios, and repeated motifs. Build a shot-usage ledger keyed by source file plus source-time range; flag every repeated range and every near-duplicate composition. A repeated shot is allowed only when the recurrence has a stated editorial purpose, and the same signature/brand shot must not be spent in the body if it is reserved for the ending. Then render the compact risk reel required by `references/iteration-budget.md`; it must cover the opening, representative evidence, densest explanation/caption state, one source↔narration seam, and the branded ending.
@@ -64,14 +85,14 @@ Do not attribute quality to a model label. Re-evaluate capabilities with observa
    - **Shot diversity:** compare the shot-usage ledger against the current episode and recent episodes in the same series. Replace unmotivated repeats before the risk reel. Do not let a small set of convenient Musk, factory, launch, or landing clips dominate when the local archive contains equally relevant alternatives.
    - **Series familiarity:** maintain a cross-episode fingerprint ledger for recurring hero sources and source-time ranges. If a viewer can recognize a shot or source video as routine member-video filler, replace it even when the exact time range is new. A fresh crop from an overused source is not fresh footage.
    - **Seek safety:** normalize every scheduled video source to CFR delivery fps and a one-second-or-shorter GOP before HyperFrames capture. Sparse-keyframe warnings are release blockers, not informational warnings.
-   - **Caption semantics:** build captions from complete spoken sentences or clauses using `references/caption-segmentation.md`; run `scripts/validate_caption_semantics.py` before rendering. Do not split cues by character count or equal duration.
+   - **Caption semantics:** build captions from complete spoken sentences or clauses using `../produce-social-video/references/caption-segmentation.md`; run `../produce-social-video/scripts/validate_caption_semantics.py --strict --require-timing CAPTIONS.json` (add `--bilingual` for English source cues, one line per language) before rendering. Do not split cues by character count or equal duration. 用户字幕硬规则：一句话一行，每个cue只能显示单行；长句按完整语义分句和实测语音边界依次显示，禁止多行及自动折行。
 8. Render in reviewable segments, run automated checks, assemble the candidate, and watch it linearly.
-   The risk reel must use the planned final audio topology: an approved music bed must be audible at measured post-gain loudness, narration/source speech must hand directly into the fixed ending, and any pause before the outro must be explicitly scripted. A silent watermark or technical-test interval may exist in a QA artifact, but it must not be presented as the viewing candidate.
+   The risk reel must use the planned final audio topology: where music is planned, verify audibility after gain and the intended ending. Preserve planned source sound or deliberate silence. Only include a separate brand outro when specifically requested. A silent watermark or technical-test interval may exist in a QA artifact, but it must not be presented as the viewing candidate.
    For every narration edit, require the producer to follow its `references/audio-boundary-safety.md`: use measured sentence boundaries, prove adjacent source ranges do not overlap, and audition the complete affected sentence chain before accepting the render.
    Require the producer to run `references/regression-lessons.md` after every repair so a local fix cannot reintroduce a previously eliminated opening, audio, picture, sequencing, or ending defect.
 9. For narration, listen to the first complete sentence and every generated segment start/end from the rendered candidate. Any stray note, prompt residue, click, breath fragment, duplicated phoneme, or provider mismatch blocks release; ASR/text equality alone cannot pass this gate.
 10. Hand the candidate to `$score-social-video`. Treat its fatal gates and score caps as independent release constraints.
-    For self-media and paid lessons, add a viewer-value audit before scoring: sample every 30 seconds and record what new knowledge or usable skill was earned; test whether the title/cover/opening promise has already begun paying off by 15 seconds; and answer `会不会停下、会不会看完、学到了什么、为什么值得互动或付费`. For paid explanatory lessons, a 45-second span with neither meaningful information/story progress nor a documented purposeful hold requires structural repair before paid-grade review; deepening the same model counts as progress.
+    公开视频先独立评传播和观看体验。若开场许诺与中段脱节，退回结构，不能用高技术分弥补。教学型课程另查知识与技能回报，保留付费解释课的45秒无进展诊断及有意停留例外。
 11. Repair every P0 issue. Repair P1 issues while the target remains unmet. Re-render every affected segment and rescore the assembled candidate.
 12. Permit at most three user-visible review rounds total: (1) risk reel/design lock, (2) first full candidate, and (3) bounded local repair. The independent scorer may run internally as often as needed before a user-visible round, but it may not conceal a structural redesign. Never lower the target or weaken a gate to make a candidate pass.
 13. If round 2 reveals broad visual direction, asset-family, voice, caption-system, or brand-ending rejection, classify it as a failed preflight, return to the risk reel once, and record why the gate failed. Do not accumulate V4–V9 full renders as the normal workflow.
@@ -81,11 +102,11 @@ For a requested `98分以上` premium target, interpret the request as an indepe
 
 ## Release thresholds
 
-- Ordinary social video: no fatal gate and score `>= 9.0`.
+- Ordinary social video: no fatal gate and score `>= 9.0`. 硬核火星人公开正片另须独立传播与观看体验 P0 通过、完整观看且制作分至少9.5，用户要求更高则从高。
 - Paid or member content: no fatal gate and score `>= 9.5`.
 - Premium target: no fatal gate, score `>= 9.8`, and a completed full linear watch.
 
-Any edit that changes timing, speech, captions, music, media windows, or scene seams requires the relevant automated checks again. It also requires another full linear watch before a `9.5+` claim.
+Any edit that changes timing, speech, captions, music, media windows, or scene seams requires the relevant automated checks again, scoped by `efficient-revisions.md`. It also requires another full linear watch before a `9.5+` claim. Reuse unaffected criterion evidence with explicit dependency proof; do not reuse the old candidate's overall verdict or claim an unperformed watch.
 
 ## Preserve separation of duties
 

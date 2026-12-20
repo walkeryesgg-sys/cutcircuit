@@ -7,7 +7,7 @@ Create this plan after requirements discovery and before production. Its purpose
 1. Define the audience, publication goal, viewing context, desired action, and one-sentence viewer promise.
 2. Build a facts ledger separating verified fact, source claim, interpretation, prediction, and unknown.
 3. State the thesis, central question, opening hook, final answer, exclusions, and factual framing.
-4. Write the complete narration/dialogue script. Mark source-language audio separately with source identity and intended evidence function.
+4. Use the supplied script verbatim unless rewriting was authorized. Otherwise write the complete narration/dialogue script. Mark source-language audio separately with source identity and intended evidence function.
 5. Divide the script into time-budgeted sections and beats. Give every beat one new narrative task.
 6. Build the shot list. Map each spoken unit to picture content, shot purpose, source, framing, motion, captions, and transition.
 7. Build the storyboard. Use images when available; otherwise use precise textual frames describing composition and action.
@@ -22,7 +22,7 @@ Create this plan after requirements discovery and before production. Its purpose
 - Make the first spoken line complete and preserve it as canonical text for TTS and captions.
 - Identify context before presenting a quotation whose pronouns or stakes depend on omitted material.
 - Keep source quotations complete enough to preserve meaning; include verified source timecodes when known.
-- End by answering the opening question in language the intended viewer can repeat.
+- For public stories, deliver the reason to watch through a specific outcome, emotion or judgment worth sharing. Follow [public P0](../../social-video-packaging/references/breakout.md) and preserve locked endings.
 
 ## Shot-list standard
 
@@ -47,6 +47,8 @@ Each panel must state:
 Storyboard fidelity should match risk. A simple talking-head recut can use concise textual panels; a motion-heavy, multi-source, paid, or brand-critical video needs scene-by-scene panels and key-frame previews where practical.
 
 ## Approval gate
+
+When the user delegated planning and production, record that exact authority and the version used. Apply the following sign-off steps only for missing or explicitly reserved approval. For public_story, [public preflight](public-preflight.md) still applies.
 
 - Show the complete human-readable plan before requesting approval.
 - Give it a version identifier and list unresolved assumptions visibly.

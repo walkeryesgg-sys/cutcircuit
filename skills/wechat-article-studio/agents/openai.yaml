@@ -1,4 +1,4 @@
 interface:
   display_name: "微信公众号内容工作室"
-  short_description: "写作、合规自检、自动改稿、标题封面与微信新号推荐评估策略"
-  default_prompt: "Use $wechat-article-studio to create, score, revise, and archive a compliant WeChat content package."
+  short_description: "按公众号传播目标写作与审稿，检查点击、持续阅读、情绪回报和自然分享"
+  default_prompt: "请用 $wechat-article-studio 把我的选题写成让圈外人愿意点开、读得过瘾、想分享的公众号文章，按授权范围复核。"

@@ -4,94 +4,63 @@ description: Create evidence-safe, high-retention social-video scripts and platf
 ---
 
 # Social Video Packaging
+
+**硬核火星人公开视频 P0 是让陌生观众停下、看得爽、想看完并主动传播，争取平台推荐、破圈和爆款。** 按[公开创作与原稿权限](references/breakout.md)决策。用户交完整稿要求配片时保留原文、立意、语气和互动，不启动改写。只做包装时将这套标准用于标题、首屏和分享场景，不改正文或追认全片。
+
+硬核火星人公开作品执行[创作禁例](../social-video-packaging/references/negative-cases.md)。创作按相关条款避错，独立盲审在初判后对照。明确命中须修复复核，局部任务不扩项。
+
+构思、改写或编排镜头时执行[导演与编剧方法](references/making.md)。获准创作时先写到第一处答案，再用中段衔接与落点决定讲法。复用已有比较，局部任务只处理相关部分。
+
+
+公开视频的开场、情绪转折与发布后复盘，使用[观众处境与传播诊断](references/viewer-response.md)。
+
+For new or explicitly editable narration, the active creative procedure is [narrative-loop.md](references/narrative-loop.md), with voice calibration examples in [narrative-calibration.md](references/narrative-calibration.md). Keep package scoring separate from script acceptance. For text-only work, use the narration branch and relevant references; do not execute title, cover or full-package deliverables unless requested. Before recommending narration, independently check the entire text against the original request and any supplied copy, including permission to change it. A local repair check cannot establish overall appeal.
+## 公开视频先讲故事（2026-11-02 用户明确要求）
+
+硬核火星人新写或获授权改写的公开视频口播不要写成知识点串联的科普讲解，要写成能吸引陌生观众追下去的真实故事。人物片讲清选择、困难和后果。科普片可以把现象与机制本身作为主线，让解释改变观众的理解。账号观点可以在结尾由故事自然引出，不强制开头或中段宣布。写稿和审稿执行[故事、持续观看与分享检查](references/scriptwriting.md#故事优先与分享动机2026-11-02)，以真实收获和持续观看为优化方向；不得承诺传播结果。此要求针对公开叙事口播，不擅改用户明确要求的课程、教程或会员原声形式。
+
 ## 本账号完播目标与持续观看（2026-10-28）
 
-硬核火星人公开视频以最终完播率 **>30%** 为优化目标。写稿、结构审查、制作或完播诊断时，先读[目标、执行方法与外部样本](references/completion-over-30.md)。目标不等于平台推荐门槛，也不等于发布前已证明达标；没有后台数据写“实测未验证”。重点检查5秒后的证据承接、同一问题的持续进展、中后段取舍与自然收束，不强制固定秒数反转或新概念。此分支不扩展已有视频仅出封面/发布信息的最小范围。
+硬核火星人公开视频按片型、时长与观众用途确定复盘指标。写稿、结构审查、制作或完播诊断时，先读[目标、执行方法与外部样本](references/completion-over-30.md)。目标不等于平台推荐门槛，也不等于发布前已证明达标；没有后台数据写“实测未验证”。重点检查5秒后的证据承接、同一问题的持续进展、中后段取舍与自然收束，不强制固定秒数反转或新概念。此分支不扩展已有视频仅出封面/发布信息的最小范围。
 
 
-设计公开视频开场、转折、付费延伸及传播复盘时使用。[viewer-response](references/viewer-response.md)
+For an authorized full package, test the same promise in autoplay, click and share contexts.
 
-
-Build a publishable package, not a list of generic clickbait variants. Optimize for the chain:
-
-`qualified impression → chosen view → early retention → sustained watch → satisfaction/share`
+`first image or click → immediate reason to care → ongoing tension or delight → payoff → share or return`
 
 Treat the title, cover, first seconds, and description as one promise. Never improve clicks by making the promise less accurate.
+
+## 已有视频：只生成封面和发布信息（2026-10-24 用户明确要求）
+
+当用户要求为当前视频生成图片、封面或发布包时，**以当前视频的最终文案和本次要求为依据，直接执行本节流程**。本节优先于下文全量工作流、默认交付清单和无条件参考阅读要求。
+
+- **最小读取范围**：读取当前视频文案一次；仅为实际出图读取所用图片技能及其必要操作说明、查看选定的人物/风格参考。复用当前上下文已有的账号风格、平台、比例和保存位置。不要扫描整个项目、素材库或记忆库，不批量读取历史执行记录、旧审查、无关技能、平台研究、方法论和证据文件；已完整读取且仍在上下文的内容不重复读。其他上级明确要求的记忆读取仍按其最小范围执行，不扩展为额外研究。
+- **生成流程**：从文案提炼一个封面主题与准确短文案 → 用适用图片技能实际生成所需比例的图片 → 同时完成标题、发布正文、话题和必要的评论引导 → 集中检查实际图片与手机缩略图、文字准确性、人物识别、画幅及文案一致性 → 保存并交付。默认仍交付16:9、4:3、3:4；用户指定比例时按指定范围。视频号短标题少于16字并准确计数。
+- **四平台标题与大片封面**：账号常规发布包分别交付抖音、视频号、B站、小红书的标题、正文与话题。每个平台至少给出5个不同的相关标签，兼顾大众热门话题与本期具体搜索词；交付前分别计数，并核对单平台文件与合集一致。每个平台先写至少三个切入点不同的标题，比较陌生观众的点击动机、平台语境、正文兑现与误读风险，再修改和选出一个首选，记录具体取舍。抖音重口语冲突，视频号兼顾自动播放与转发卡片，B站讲清能看懂的具体问题，小红书把主体、主题和自然搜索问法放进标题。首选是编辑判断，实际点击偏好用发布数据验证。海报以电影大片为视觉方向，用主体、光线与尺度讲清冲突，把一句有钩子的短文案做成缩略图可读的主标题；按比例重构，检查导出图。
+- **范围约束**：保留文案的主题、观点和修辞，不新增未经支持的事实或把未来计划写成已完成。不重写旁白，不重渲染视频，不重跑ASR、全片解码、整片评分或视听审查；不重新采访用户，不为出图增加审批。明确缺少文案时才查找同项目当前稿；选定参考缺失或新文案需要额外事实时，只补查该具体依赖。
+- **轻量交付**：图片和发布信息放入当前项目的`发布包/`；封面用`封面/封面-16x9.png`、`封面-4x3.png`、`封面-3x4.png`，文案用`发布信息.txt`及需要时的`视频号发布文案.txt`。检查结果只记现有日志中的几行，不另建成套设计、评分、验收或文件绑定报告，不为未改视频计算哈希。保留必要的图像提示词和来源信息；仅对实际失败项修复，相关检查通过即交付。
 
 For factual review and before rejecting dramatic wording, read [自媒体事实与修辞分级](references/factual-expression.md). Preserve proportionate exaggeration, metaphor and fluent spoken shorthand when the factual basis is sound. Evaluate substantive meaning in context rather than demanding literal, word-for-word source equivalence; record non-material doubts without stopping production or automatically adding corrective explanations.
 
 ## Member original-audio selections
 
+When planning on-screen titles or core takeaways for this user's member portrait videos, read [the portrait design and takeaway contract](../produce-social-video/references/member-portrait-design.md). Prepare source-grounded, ordinary-language takeaways before production; about three topic changes are the default, not rapid paragraph-by-paragraph summaries. Keep editorial paraphrases distinct from verified verbatim quotations.
+
 For `member_source_curated` / 会员原声精选, read [references/member-source-publishing.md](references/member-source-publishing.md). Deliver source-grounded publication copy explaining background, actual selected content, significance and a concrete viewer reflection. This mode overrides generic forced reversals, narrated exclusive analysis and public CTAs; keep promise and factual audits.
 
-## Required workflow
+## 按交付物选择流程
 
-1. **Inspect the source.** Read the script or brief. If a video exists, inspect its metadata, representative frames, opening, and key claims. Do not infer the story from a filename alone.
-2. **Identify the release context.** Determine platform(s), audience, format, duration, account voice, publication goal, and whether the package is for discovery, search, subscribers, social forwarding, or conversion. Make safe assumptions when unspecified and label them. When WeChat Channels is among the requested platforms, treat it as the primary platform unless the user says otherwise.
-3. **Refresh platform rules.** If publishing is imminent or exact limits/features matter, check current official platform documentation. Platform interfaces and limits change; do not rely on remembered numeric limits. Use [platforms.md](references/platforms.md) for stable tendencies and research routing.
-4. **Create an evidence ledger.** Separate:
-   - confirmed facts;
-   - attributed claims or plans;
-   - estimates/comparisons;
-   - interpretations;
-   - unresolved or unsafe claims.
-   Reject any title or cover that upgrades a plan into an accomplished fact, a campus into one building, an estimate into a measurement, or a person's claim into consensus.
-5. **Find the audience question.** Express the story as one concrete question a non-expert would care about. Prefer a real contradiction, consequence, scale comparison, decision, or hidden cause. See [method.md](references/method.md).
-6. **Choose one lead promise.** Rank candidate hooks by audience relevance, surprise, visual proof, evidence strength, distinctiveness, and ability to pay off early. Keep secondary facts for the description or video.
-7. **Assign the three surfaces.** Write a one-line packaging contract. The cover makes the object, emotion, or scale visible; the title supplies the contradiction, question, or consequence; the opening acknowledges the promise and soon supplies a concrete clue, action, or conflict that advances it. The final answer or author judgment may be revealed later, after the evidence earns it. If all three repeat the same sentence, redesign the package.
-8. **Generate title prototypes.** Produce candidates across at least four distinct structures, including:
-   - direct question;
-   - statement that creates a question in the viewer's mind;
-   - scale plus consequence;
-   - apparent contradiction;
-   - mechanism or hidden cause.
-   Do not create superficial synonym variants.
-9. **Score and reject.** Apply the rubric in [method.md]. An evidence failure is disqualifying regardless of click potential. Recommend one primary title and two genuinely different alternates, explaining the tradeoff briefly.
-10. **Write for retention when narration is requested.** Read [scriptwriting.md](references/scriptwriting.md). Build the body around `hook → surprise → reversal → elevation`, with early meaningful clues and progressive story development. Use 15–30 seconds as a pacing diagnostic, not a deadline to explain or reveal an answer; a developing scene, action, or consequential choice can also reward attention. For public-facing 硬核火星人 narration, also read [end-cta.md](references/end-cta.md), select one eligible homepage-retention CTA at random, and integrate it into the final 1–2 sentences without weakening the earned ending. Keep claims inside the evidence ledger even when the voice becomes dramatic.
-    - Treat the first three seconds as a hard gate. Open with a familiar entity plus a concrete abnormal fact, consequential conflict, costly decision, or evidence-backed counterintuitive claim. Create one answerable information gap and soon provide a relevant clue, action, or conflict. Do not force an immediate conclusion or opening declaration of the account’s position. Reject greetings, topic announcements, background-first openings, and empty reaction formulas such as “这让我惊呆了” when the following fact does not earn the emotion.
-    - For every public-facing 硬核火星人 script, state one **account-exclusive analysis**: a distinctive interpretation that changes what the event means, not a summary or an invented exclusive fact. Record the factual bridge that supports it and surface the analysis early enough to influence the hook or main narrative. Without a defensible account-exclusive analysis, the script fails.
-    - Design one **real disagreement** when the evidence supports competing judgments. Use a consequential fault line—ambition versus feasibility, speed versus risk, fans' interpretation versus critics' interpretation, or present constraint versus future bet—and invite the audience to choose or reason. Do not invent opposition, misquote critics, leave a factual hole on purpose, or turn speculation into certainty merely to provoke comments.
-11. **Adapt by platform.** Do not paste one title and description everywhere. Apply [platforms.md](references/platforms.md) and produce native copy for each requested platform. For WeChat Channels, always read [wechat-channels.md](references/wechat-channels.md) and audit both the autoplay encounter and the forwarded-card encounter.
-    - **MuskKnowledgeLab hard gate:** a WeChat Channels short title must contain **fewer than 16 Chinese characters**. Count the exact publishable title, excluding no platform UI text. Put mechanism, attribution, and forwarding context in the cover, opening line, and publishing copy instead of overflowing the short title. Reject the package until the count is shown and passes.
-12. **Deliver the cover system.** Create coordinated, upload-ready 16:9, 4:3, and 3:4 **image files** as well as their briefs, using [covers.md](references/covers.md). A brief, screenshot sheet, or prompt alone is not a cover deliverable. Preserve the same visual thesis while recomposing—not stretching—the image. Inspect every exported design at feed-card size, not only full canvas, and save the files beside the publication package.
-13. **Run the promise audit.** Verify:
-    - title and cover complement rather than repeat each other;
-    - opening acknowledges the promised question immediately;
-    - the main promise is substantially answered in the video;
-    - key entities appear early enough for search and comprehension;
-    - description adds context instead of restating the title;
-    - sources, attribution, uncertainty, and copyright status are handled.
-14. **Run the unified quality gate.** Apply [quality-gate.md](references/quality-gate.md), then the deeper narration audit in [scriptwriting.md](references/scriptwriting.md). Revise every fatal failure and every weak dimension. Do not award points without citing the exact artifact that earns them.
-15. **Prepare iteration.** Test materially different theses, not punctuation or synonyms. When analytics are available, diagnose the whole funnel and segment by traffic source where possible. Do not treat CTR alone as the winner. Prefer watch time, retention, satisfaction, or qualified viewing when the platform supports native tests.
-16. **Save to the knowledge project.** Unless the user names another destination, save research notes, scripts, publishing copy, audits, and generated covers under the active Obsidian project's production area, using one folder per content item. Keep the original media directory source-only. Never place skill outputs beside downloaded/raw video files merely because the source video lives there.
-
-## Default deliverable
-
-Use [output-template.md](references/output-template.md). Include:
-
-- packaging thesis and intended audience;
-- evidence ledger and wording boundaries;
-- primary user question;
-- hook ranking;
-- a clean, TTS-ready narration when requested, plus a separate scored audit;
-- one integrated end-of-video homepage CTA for public-facing 硬核火星人 narration, selected from the rotation bank rather than repeated mechanically;
-- the exact first-three-second line, one evidence-backed account-exclusive analysis, and one real-disagreement design for every public-facing 硬核火星人 script;
-- platform-specific title, cover text, description/caption, hashtags/tags, and CTA;
-- 16:9, 4:3, and 3:4 cover briefs with safe crop notes;
-- actual, upload-ready 16:9, 4:3, and 3:4 cover image files;
-- title-cover-opening promise check;
-- A/B alternatives and what each test is designed to learn.
-
-Do not overwhelm the user with dozens of unranked titles. Show the reasoning that changes the choice, then make a clear recommendation.
-
-For the MuskKnowledgeLab workspace, default to `07 Production/<content-name>/`. Keep Markdown and related cover assets together inside that project folder, and link to the external source media rather than copying the source video into Obsidian.
+- 新口播与获授权的结构重写执行下方口播必读参考。依据原始要求和证据比较不同开头与讲法，保留样本校准、独立冷读、Humanizer、编辑后保真和最终全文复核。小修只返工受影响内容，涉及结构或推荐终稿时仍做规定的整体验收。锁稿配片只优化视听呈现，Humanizer 不改底稿。文字任务不启动制作或发布。
+- 已有视频包装或局部调整先读 [局部修改](../cutcircuit/references/efficient-revisions.md)。只改封面时沿用原文和事实材料，仅检查封面相关项和交付路径。仅标题、简介、话题或封面任务按上方已有视频约定和下方参考，若需新写标题或设计包装，选读 [包装步骤](references/package-steps.md) 对应步骤及验收项。不要为单项交付生成其他资产。
+- 完整新发布包必读 [完整流程和交付清单](references/package-steps.md) 与下方命中的参考。用户指定平台和输出范围优先。研究与创作成果归入现有 Obsidian 项目。改稿前后核对事实、时间、引语、推断和作者立场。
+- 已读未变且仍在上下文中的同一参考复用一次。操作前仍须读完当前任务必读部分。不同技能的同一证据沿用同一条记录，避免反复填表。
 
 ## Quality bars
 
 - Use natural language native to the platform and account; avoid press-release tone, generic AI phrasing, and empty intensifiers such as “震撼”“炸裂”“颠覆” unless the content itself earns them.
-- Prefer concrete images, consequential verbs, short spoken sentences, controlled exaggeration, and progressive revelation over exposition-first writing.
+- Prefer concrete images, consequential verbs, natural spoken cadence with varied sentence lengths, controlled exaggeration, and progressive revelation over exposition-first writing. For Chinese narration, apply the “先讲顺，再去套话” guidance in [scriptwriting.md](references/scriptwriting.md): keep useful transitions and repetition; do not turn the question chain into mechanical question-and-answer relays.
 - Treat factual safety and cold-start appeal as coequal gates: a truthful script with no immediate reason to keep watching is not a release candidate.
-- Make the viewer update their mental model at least twice: the surprise expands the story; the reversal changes what the story means.
+- Let the story change what the viewer understands, cares about or anticipates; do not impose a number of reversals or mental-model updates.
 - Let emotion rise from facts and consequences. Never turn speculation into certainty merely to achieve a dramatic reversal.
 - Put recognizable entities and concrete stakes before unfamiliar project names.
 - Prefer an understandable comparison over a contextless large number.
@@ -106,7 +75,7 @@ For the MuskKnowledgeLab workspace, default to `07 Production/<content-name>/`. 
 
 - Read [method.md](references/method.md) for hook discovery, question design, scoring, descriptions, and analytics diagnosis.
 - Read [scriptwriting.md](references/scriptwriting.md) whenever writing, rewriting, or auditing narration/body copy.
-- For long-form business explainers, entrepreneur/company stories, or a topic that must turn technical information into a commercial narrative, also read [commercial-explainer-playbook.md](references/commercial-explainer-playbook.md) before outlining. Complete its packaging contract and beat ledger; do not use it to imitate a named creator's phrasing.
+- For actual business explainers or commercial-mechanism stories (not every entrepreneur, company or technology topic), also read [commercial-explainer-playbook.md](references/commercial-explainer-playbook.md) before outlining. Use its public-story branch for public commentary. Reserve course worksheets for lessons.
 - Read [end-cta.md](references/end-cta.md) whenever writing public-facing 硬核火星人 narration or when the user asks for a homepage, follow, or next-video CTA.
 - Read [platforms.md](references/platforms.md) for the requested platforms only.
 - Read [wechat-channels.md](references/wechat-channels.md) whenever WeChat Channels（视频号）is requested or is the primary release surface.

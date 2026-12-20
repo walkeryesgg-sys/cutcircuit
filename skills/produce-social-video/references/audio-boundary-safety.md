@@ -33,3 +33,7 @@ Apply this procedure whenever narration or source speech is trimmed, split, repl
 - **Patch cascade:** repeated local fixes changed one boundary while leaving the neighboring boundary stale. Rebuild the complete local sentence chain instead of patching one clip in isolation.
 
 Do not label a speech edit final until the ledger checks and the normal-speed seam audition both pass.
+
+## Explicitly authorized pending-review candidate
+
+See [candidate-production.md](candidate-production.md). Its narrow candidate exception applies when the user authorizes production despite unavailable perceptual review. All final/release acceptance requirements above remain in force.

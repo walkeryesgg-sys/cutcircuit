@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "output_sha256": "COPY_FROM_RENDER_RECEIPT",
+  "timeline_sha256": "COPY_FROM_RENDER_RECEIPT",
+  "reviewer": "实际评审者或独立评审上下文ID",
+  "independent": false,
+  "checks": {
+    "full_audio_listen": {"status": "unverified", "evidence": ""},
+    "full_video_watch": {"status": "unverified", "evidence": ""},
+    "source_fidelity": {"status": "unverified", "evidence": ""},
+    "caption_accuracy": {"status": "unverified", "evidence": ""},
+    "framing_readability": {"status": "unverified", "evidence": ""},
+    "editorial_payoff": {"status": "unverified", "evidence": ""}
+  }
+}

@@ -15,7 +15,7 @@
 | Voice/provider |  |  | Provenance or audio failure |
 | Caption model |  |  | Readability or sync failure |
 | Brand outro |  |  | Explicit approval only |
-| Explanation engine |  |  | Evidence invalidates model or user changes thesis |
+| Public story or lesson objective |  |  | Audience promise breaks, evidence fails or user changes direction. Preserve supplied copy. |
 | Open Design template family |  |  | Readability, semantic fit, or direction failure |
 
 ## Review rounds

@@ -22,11 +22,11 @@ Do not render the full program until all are true:
 - voice provider and exact voice are proven with a clean first sentence;
 - captions are generated from the final audio ledger and pass semantic segmentation;
 - every source has a semantic role, native aspect-ratio plan, perceptual clarity verdict, playable duration, CFR fps, and seek-safe GOP;
-- recent-shot reuse, series watermark, intro, and fixed outro are resolved;
+- recent-shot reuse, series watermark, intro, and ending (no default outro) are resolved;
 - contact sheets reveal no off-topic filler, repeated motif, slide-like wrapper, distortion, or low-contrast brand element;
 - project checkpoint fields accurately reflect these passes. A false prerequisite blocks assembly.
 
-Run independent scoring mentally/locally against the 9.5 standard before spending on a review render. Fix objective defects invisibly inside round 0.
+Run the producer's preflight against the applicable standard before spending on a review render. This is author checking, not independent scoring. Fix objective defects inside round 0; reserve independent acceptance for review of the actual artifact.
 
 ## Round 1 — compact risk reel and design lock
 
@@ -37,7 +37,7 @@ Render a short diagnostic reel containing:
 3. the densest explanation/card/caption state;
 4. one narration↔source seam and one chapter seam;
 5. one bright and one dark watermark background;
-6. the complete fixed ending.
+6. the complete story ending.
 
 Use real audio, real fonts, real grading, real captions, and final aspect-ratio processing. Do not show placeholders. The user reviews the decisions with the highest subjective cost: tone, footage family, clarity, information style, caption behavior, and brand ending.
 
@@ -56,7 +56,9 @@ The first full candidate should already be a coherent 9.5 attempt. Never present
 
 ## Round 3 — bounded repair and release
 
-Accept only localized corrections: a small number of shots, caption boundaries, levels, seams, or factual labels. Re-render affected segments, run regression checks, reassemble, rescore, and complete another linear watch.
+Scope local work with [the revision policy](../../cutcircuit/references/efficient-revisions.md): preserve validated segments and unchanged criterion evidence, inspect the affected windows and adjacent seams, then bind the new master. An authorized minor maintenance delivery does not itself request a fresh whole-video score. A new release verdict or high-score claim still requires the complete scoring and linear-watch gates below.
+
+Accept only localized corrections: a small number of shots, caption boundaries, levels, seams, or factual labels. Re-render affected segments, run affected regression checks, reassemble and obtain scoped independent review. Complete another full linear watch and whole-video scoring when issuing a new release verdict or high-score claim; an explicitly scoped maintenance result does not automatically restart them.
 
 If round 3 requires a new visual system, wholesale asset replacement, voice replacement, or ending redesign, record a failed preflight. Return once to round 1 rather than calling the new master V4/V5 and continuing indefinitely.
 
@@ -75,3 +77,7 @@ For each user-visible round record:
 Version numbers alone are not an iteration ledger.
 
 Start from [`../assets/iteration-ledger.template.md`](../assets/iteration-ledger.template.md). Do not count internal preflight failures as user review rounds; do record them so the failed gate becomes reusable process knowledge.
+
+## Explicitly authorized pending-review candidate
+
+See [candidate-production.md](candidate-production.md). Its narrow candidate exception applies when the user authorizes production despite unavailable perceptual review. All final/release acceptance requirements above remain in force.

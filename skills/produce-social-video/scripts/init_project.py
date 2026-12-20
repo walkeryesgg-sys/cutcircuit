@@ -24,7 +24,7 @@ def main():
     parser.add_argument(
         "--confirmed",
         action="store_true",
-        help="Assert that the user explicitly approved the supplied brief",
+        help="Confirm user authorization, including delegated production",
     )
     args = parser.parse_args()
 
@@ -42,6 +42,12 @@ def main():
         joined = "\n".join(f"- {item}" for item in brief_errors)
         raise SystemExit(f"Approved brief is incomplete:\n{joined}")
 
+    audit = None
+    if approved_brief["creative"]["program_type"] == "public_story":
+        from public_preflight import verify
+        audit = verify(args.brief_file, "brief")
+        if args.subject.strip() != approved_brief["editorial"]["topic"].strip():
+            raise SystemExit("Subject differs from reviewed editorial.topic")
     args.project.mkdir(parents=True, exist_ok=True)
     template = Path(__file__).resolve().parent.parent / "assets/video-project.template.json"
     data = json.loads(template.read_text(encoding="utf-8"))
@@ -52,7 +58,7 @@ def main():
             "platform": args.platform,
             "width": 1080 if args.vertical else 1920,
             "height": 1920 if args.vertical else 1080,
-            "release_score_target": args.score_target,
+            "release_score_target": max(9.5, approved_brief["acceptance"]["release_target"], args.score_target) if audit else args.score_target,
             "duration_target_seconds": approved_brief["delivery"][
                 "duration_target_seconds"
             ],
@@ -65,6 +71,8 @@ def main():
         }
     )
     data["checkpoints"]["brief_confirmed"] = True
+    if audit:
+        data["editorial_review"] = audit
     output = args.project / "video-project.json"
     if output.exists():
         raise SystemExit(f"Refusing to overwrite existing manifest: {output}")

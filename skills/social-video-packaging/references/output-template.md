@@ -33,19 +33,21 @@ Recommend one primary and two materially different alternates.
 - Cover copy:
 - Description/caption:
 - Hashtags/tags/topics:
-- CTA:
+- CTA (optional, may be omitted):
 - Opening promise line:
 - Exact first-three-second line:
-- Account-exclusive analysis:
+- Author contribution (interpretation / character understanding / selection / earned emotion):
 - Factual bridge supporting the analysis:
-- Real disagreement or decision tradeoff:
-- Strongest case for each side:
-- Specific audience judgment prompt:
+- Real disagreement or decision tradeoff, only when present:
+- Strongest case for each side, when relevant:
+- Natural sharing/response reason:
 - Platform rationale:
 
 Repeat for requested platforms. Do not duplicate copy without adapting it.
 
 ## Cover system
+
+For 硬核火星人, apply the full-bleed photographic style in `covers.md`: headline over the photo, no upper/lower split. Save current exports with the stable paths in `delivery-layout.md`; list those actual paths in the package.
 
 ### 16:9 — 1920×1080
 
@@ -105,4 +107,4 @@ For 视频号, record the whole `title/publishing copy + cover + first line` com
 - Description/search/credibility:
 - Technical/accessibility:
 - Testability:
-- Total score and mandatory revisions:
+- Mandatory revisions and unverified checks (package score only when useful; no default narration self-score):

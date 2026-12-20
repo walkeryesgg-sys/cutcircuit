@@ -16,8 +16,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "CutCircuit",
-    "shortDescription": "Source, cut, score, repair, and deliver videos.",
-    "longDescription": "Nine original skills for research sourcing, WeChat article packages and delivery, social images and video packaging, plus evidence-led video production with independent quality review.",
+    "shortDescription": "Plan, create, and review videos, articles, and social images.",
+    "longDescription": "Twelve original skills for research sourcing, WeChat article packages and delivery, social images and video packaging, plus evidence-led video production with independent quality review.",
     "developerName": "wangdongwu",
     "category": "Creative",
     "capabilities": [

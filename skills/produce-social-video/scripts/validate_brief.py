@@ -113,7 +113,14 @@ def load_and_validate(path):
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         raise ValueError(f"Cannot read brief JSON: {exc}") from exc
-    return data, validate_brief(data)
+    errors = validate_brief(data)
+    if not errors and get_path(data, "creative.program_type") == "public_story":
+        from public_preflight import verify
+        try:
+            verify(path, "brief")
+        except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+            errors.append(f"public_story preflight: {exc}")
+    return data, errors
 
 
 def main():

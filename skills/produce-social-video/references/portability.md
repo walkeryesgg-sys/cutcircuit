@@ -4,6 +4,8 @@ This skill uses plain Markdown, Python standard library, JSON, FFmpeg, and comma
 
 ## Install
 
+For the full workflow, install the plugin or copy its sibling skill folders together. The commands below install only the production skill. Public projects also use `social-video-packaging`, `cutcircuit` and `score-social-video`.
+
 Run:
 
 ```bash

@@ -22,8 +22,8 @@ Paid original-audio selections from talks, interviews or engineering visits, acc
 
 Use for a free public-facing story, event, profile, prologue, or audience-entry video.
 
-- Optimize for cold-viewer comprehension, curiosity, story movement, evidence, and a shareable conclusion.
-- A membership bridge or call to action is allowed only when the approved brief explicitly requires it. Otherwise omit it.
+- Optimize for the [public P0](../../social-video-packaging/references/breakout.md). A technical or business subject can be a public story. A supplied script governs the words, while editing controls how the audience experiences them.
+- Preserve interaction already present in supplied copy. For original work follow [the closing guidance](../../social-video-packaging/references/end-cta.md). Only add membership promotion when requested.
 - Never reveal or pre-announce unavailable member content.
 - For an official `硬核火星人` public release, target no fatal gate and score `>=9.5`; generic public videos outside the series may use the ordinary `>=9.0` threshold.
 

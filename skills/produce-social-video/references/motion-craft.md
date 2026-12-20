@@ -40,6 +40,8 @@ Drive the timeline from the composition's absolute media time. A frame rendered 
 
 ## Movement language
 
+For shot selection or porting numbered effects, use [动效选用与实拍衔接](../../cutcircuit/references/motion-prompt.md). Reuse the storyboard decision. A selected element’s measured timing and easing take precedence over the generic defaults below.
+
 - Prefer `x`, `y`, `scale`, `rotation`, and `autoAlpha` over `left`, `top`, `width`, or `height`.
 - Prefer `power1.out` or `power2.out` for clean entrances, `power2.inOut` or `power3.inOut` for deliberate camera moves, and `none` for constant-speed tracking.
 - Reserve bounce, elastic, large overshoot, and conspicuous rotation for content that explicitly supports a playful style.

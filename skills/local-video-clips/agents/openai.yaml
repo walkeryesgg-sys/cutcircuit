@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Video Clips"
+  short_description: "保留完整语境，比较陌生观众想听完、看得过瘾并愿意分享的原声片段"
+  default_prompt: "使用 $local-video-clips，在保留完整语境的前提下，找出最想听完并分享的片段，说明真实入点和取舍。"

@@ -1,5 +1,10 @@
 # Packaging method
 
+硬核火星人公开视频执行[传播与观看体验 P0](breakout.md)。
+
+
+从同一份真实材料里选出最能让陌生人停下、愿意接着看并转述的入口。先比较每个标题对应的第一幕和正文兑现，不能让标题评分、惊叹词或关键词数量替弱内容过关。
+
 ## Contents
 
 1. Audience question
@@ -153,7 +158,7 @@ Use this flexible sequence:
 - body: 2–5 concrete points or a short narrative;
 - boundary: what is confirmed versus planned;
 - sources/chapters when the platform and format reward them;
-- one focused CTA;
+- zero or one relevant CTA, only when useful;
 - a small set of relevant hashtags.
 
 The first one or two lines must work when truncated: identify the object and give a reason to continue. Include important entities and search language naturally, not as a keyword list. For research-heavy work, separate concise audience-facing copy from a source/attribution block. A description cannot repair a misleading title or an opening that delays the promised value.

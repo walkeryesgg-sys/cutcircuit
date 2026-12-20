@@ -1,5 +1,7 @@
 # Release gates
 
+Select full-production versus local-revision scope under [the revision policy](../../cutcircuit/references/efficient-revisions.md) first. Lists below describe full-video acceptance coverage, not repeated commands per agent or per local change. Reuse candidate-bound mechanical results; combine compatible scans in one decode pass when practical. Preserve required complete watch/listening for a new release verdict; do not substitute sample checks for it. Cover-only work has no changed video/audio dependency.
+
 ## Fatal gate
 
 Block release for:
@@ -11,7 +13,7 @@ Block release for:
 - materially misleading factual claims presented as fact; apply [自媒体事实与修辞分级](../../social-video-packaging/references/factual-expression.md): proportionate rhetoric, ordinary paraphrase and non-material approximation with a sound factual basis are not factual release blockers;
 - material rights/privacy risk;
 - broken opening or ending.
-- viewer-facing dead air before the fixed outro, including a silent technical-test interval not required by the approved script;
+- viewer-facing dead air before the ending (no default outro), including a silent technical-test interval not required by the approved script;
 - an approved music treatment that is absent, effectively inaudible after gain, discontinuous before the outro, or replaced by unintended silence;
 - any unintended sound before, inside, or after narration, including a musical note, reference-prompt residue, click, breath fragment, duplicated phoneme, or synthesis artifact;
 - an approved native TTS provider replaced by a clone, voice conversion, zero-shot imitation, or other provider without explicit approval;
@@ -50,7 +52,7 @@ Any active fatal issue caps the score according to `$score-social-video`; never 
 - Normalize every scheduled source to CFR at the delivery frame rate and a GOP no longer than one second before HyperFrames capture. Treat compiler sparse-keyframe warnings as failed prerequisites; do not proceed to a monolithic final render with warnings active.
 - Run freeze/repeated-frame detection on the assembled candidate, then watch every flagged interval and at least one fast-motion interval per source at normal speed. A sharp contact-sheet frame cannot pass motion smoothness.
 - Measure integrated loudness and true peak; for the `硬核火星人` online master review around -16 LUFS and require true peak at or below -1 dBTP unless an approved platform specification overrides it.
-- Export or analyze the post-gain music bus separately from dialogue. Track presence is not evidence of audibility; record its measured level and listen to the opening, a dense speech passage, the final conclusion, and the outro.
+- When music is planned, export or analyze the post-gain music bus separately from dialogue. Track presence is not evidence of audibility; record its measured level and listen to the opening, a dense speech passage, the final conclusion, and the outro.
 
 ## Mandatory experiential coverage
 
@@ -68,7 +70,7 @@ Any active fatal issue caps the score according to `$score-social-video`; never 
 - 对每个额外 B-roll 窗口核对逐句相关性；泛科技填充、无关网页/引文截图和重复素材必须删除。
 - Watch each chapter transition.
 - Watch final 15 seconds.
-- Confirm the final 15 seconds contain a completed conclusion, a perceptible musical lift or deliberate release, and a motivated transition into the fixed outro; an abrupt cut from an unfinished teaching beat fails.
+- Review the actual ending in context, including the preceding setup. A deliberate release into original sound, silence or an honest unresolved question can complete the promise. A truncated explanation or accidental gap fails. No fixed closing duration or musical lift is required.
 - Verify the final conclusion answers the opening question in language a beginner can repeat without specialist vocabulary.
 - Verify each main chapter contains an evidence-bounded program judgment or decision rule beyond source paraphrase, and that the viewer can distinguish it from the speaker's original claim.
 - Verify every foreign-language source-audio interval against a subtitle-coverage ledger; topic summaries do not satisfy this check.
@@ -76,7 +78,7 @@ Any active fatal issue caps the score according to `$score-social-video`; never 
 - Verify a looped music bed at every loop boundary for clicks, gaps, gain jumps, and tempo discontinuity; verify the normal program bed uses one fixed gain apart from approved intro/outro fades.
 - Verify the series watermark at the start, midpoint, and end of every materially different scene style.
 - Confirm captions remain in the lower safe area unless each exception avoids a verified collision.
-- Verify the outro uses the approved fixed brand copy and contains no invented next-episode preview.
+- Verify the outro uses the approved brand copy only if requested and contains no invented next-episode preview.
 - For paid or 9.5+ delivery, watch the entire video linearly.
 
 ## Attraction and taste
@@ -97,10 +99,10 @@ Check:
 - real footage is visually substantial rather than reduced to a decorative thumbnail; for evidence-led courses, use roughly 40:60 graphics-to-footage overall and full-screen source during source audio unless an approved functional comparison requires otherwise.
 - no persistent white/light presentation canvas wrapping live footage; brightness must come from footage correction and clear hierarchy, not a slide shell.
 - adjacent media changes contain no exposed black/empty interval; use a hard cut or 4–8-frame overlap.
-- a cinematic outro has time to resolve: moving hero footage around 6 seconds or longer and a readable final hold around 0.8–1.2 seconds.
+- only for an explicitly requested cinematic outro, allow time to resolve: moving hero footage around 6 seconds or longer and a readable final hold around 0.8–1.2 seconds.
 
 ## Threshold
 
-- `>=9.0`: publishable.
+- `>=9.0`: ordinary execution threshold only. 硬核火星人公开视频须独立内容审查通过、完整视听和至少9.5，要求更高时从高。
 - `>=9.5`: paid-content quality.
 - `>=9.8`: premium, with no fatal gate and completed full watch.

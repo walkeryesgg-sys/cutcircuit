@@ -1,18 +1,26 @@
 ---
 name: produce-social-video
-description: Discover requirements through a mandatory pre-production interview, obtain an explicit brief confirmation, then autonomously plan, script, source, narrate, caption, edit, animate, render, score, repair, and deliver high-quality self-media or paid-course videos. Use when Codex, Claude, Cursor, or another agent must create or substantially revise a social video from a topic, script, source footage, transcript, or asset library while preserving provenance, meeting modern retention practices, and enforcing the score-social-video 10-point release standard.
+description: Produce or substantially revise public videos for audience enjoyment, sharing and discovery, or paid videos for their intended audience. Plan, source, narrate, caption, edit, render and check delivery while preserving supplied scripts, authorization and provenance. Excludes standalone script, cover and publishing requests.
 ---
 
 # Produce social video
 
-中文配音在生成样段前核对停连、重心与整体节奏。[tts-phrasing](references/tts-phrasing.md)
+**硬核火星人公开视频 P0 是让陌生观众停下、看得爽、想看完并主动传播，争取平台推荐、破圈和爆款。** 按[公开创作与原稿权限](../social-video-packaging/references/breakout.md)决策。用户说“用这个文案做视频”即锁稿。制作授权与改写授权分开核对，按[公开制作预检](references/public-preflight.md)执行。
+
+硬核火星人公开作品执行[创作禁例](../social-video-packaging/references/negative-cases.md)。创作按相关条款避错，独立盲审在初判后对照。明确命中须修复复核，局部任务不扩项。
+
+硬核火星人公开视频创作以观众能亲自发现、愿意复述的一幕为起点。构思、改写或编排镜头时执行[导演与编剧方法](../social-video-packaging/references/making.md)。在分镜中保留先看后听的顺序、条件标记和原声空间。复用已有比较，局部任务只处理相关部分。
 
 
 Create the finished viewing experience, not merely a technically valid MP4.
-## 本账号完播率目标（2026-10-28）
+## 按片型分析观看表现
 
-硬核火星人公开视频以最终完播率 **>30%** 为优化目标。新稿、结构重做或叙事制作前读[统一目标、持续观看方法与样本](../social-video-packaging/references/completion-over-30.md)：把前30秒证据、中段进展、后段兑现及最可能退出的段落记在现有分镜/执行记录。保留自然语速与类型差异，不强行缩时长或加快配音。无发布数据只能记录目标与未验证，不能保证30%或新增等待上线的生产门禁；不增加重复采访/审批，不扩大局部任务范围。
+硬核火星人公开视频按片型、时长与观众用途确定复盘指标。新稿、结构重做或叙事制作前读[分片型目标、持续观看方法与样本](../social-video-packaging/references/completion-over-30.md)：把前30秒证据、中段进展、后段兑现及最可能退出的段落记在现有分镜/执行记录。保留自然语速与类型差异，不强行缩时长或加快配音。无发布数据只能记录目标与未验证，不能保证实测成绩或新增等待上线的生产门禁；不增加重复采访/审批，不扩大局部任务范围。
 
+
+## 文案按题材路由
+
+硬核火星人公开视频新写或获准重构前执行 [narrative-loop.md](../social-video-packaging/references/narrative-loop.md)，并读取 [narrative-calibration.md](../social-video-packaging/references/narrative-calibration.md) 中的连续对照样本与适用的已授权原文。技术服务人物目标、行动、代价与未来；不强制每章商业解释、认知模型、反转或争议。商业课程仍按其专用模板检验推导与付费价值，会员原声仍按原声类型合同执行。流程记录不能替代实际稿件的观看动机与情绪推进。
 
 ## Member original-audio curation
 
@@ -20,11 +28,15 @@ For 会员原声精选 / curated original-audio member talks, read [references/m
 
 ## Mandatory pre-production gate
 
+For this user's member videos delivered in 9:16, read [references/member-portrait-design.md](references/member-portrait-design.md) before planning or laying out frames. Use the established navy/warm-white/warm-gold design and [assets/member-portrait.css](assets/member-portrait.css). Before production, prepare about three source-grounded, plain-language core takeaways with evidence and time ranges; keep the title persistent and change each takeaway only with a substantive topic change. This visual contract does not change the selected program's narration or release gates. Established defaults require no repeat interview.
+
+The interview and complete-plan workflow below governs new or substantial production. For a localized change to an existing confirmed video, read [the revision policy](../cutcircuit/references/efficient-revisions.md), record the change in the existing execution log, and apply only the relevant production gates. Existing authorization remains valid; a small outro addition does not require restarting the full-video workflow.
+
 Authorization precedence: an explicit request to design and produce from scratch, with permission to revise the script, authorizes those stages. Record the current instruction and make a concrete plan before production; continue without repeating an approval question. The interview/version-approval procedure below applies to unresolved or not-yet-authorized production. Established series defaults need no new interview. Read `../cutcircuit/references/verified-production.md` for rebuilds and premium production, and run its shared-timeline validator before rendering.
 
-Do not start production merely because the user supplies a topic, URL, script, or asset folder. Begin with a short requirements interview, even when the initial request appears detailed.
+Do not start production merely because the user supplies a topic, URL, script, or asset folder. Ask only for consequential unresolved decisions after using the existing brief and authorization.
 
-Before explicit confirmation, allow read-only discovery and planning work: inspect supplied files, existing series defaults, prior approved outputs, source metadata, and transcripts already supplied or safely available without material acquisition. Write the proposed script and planning documents, but do not download production footage, generate voice or images, edit, animate, render, publish, or mutate supplied project assets.
+Before explicit confirmation, allow read-only discovery and planning work: inspect supplied files, existing series defaults, prior approved outputs, source metadata, and transcripts already supplied or safely available without material acquisition. Preserve supplied copy, draft only authorized new text and planning documents, but do not download production footage, generate voice or images, edit, animate, render, publish, or mutate supplied project assets.
 
 ### Requirements interview
 
@@ -64,13 +76,7 @@ For short or simple work, concise textual storyboard panels are acceptable. For 
 
 ### Plan confirmation
 
-Return the plan with a compact **制作确认单** summarizing the binding decisions. Assign a visible plan version such as `v1`. End with one explicit confirmation question that names that version.
-
-Production begins only after the user clearly approves the complete plan version with language such as “确认 v1”“同意这个制作方案”“按这版开始制作” or an equivalent unambiguous instruction. Silence, an unanswered question, an earlier generic “直接做”, approval of only one sub-decision, or approval given before the plan was presented does not satisfy this gate.
-
-Record the approved plan version, approval statement, and planning artifact paths in `assets/approved-brief.template.json`. Validate the machine-readable contract with `scripts/validate_brief.py`. Do not ask the user to read JSON; show the human plan and keep the validated JSON as the production contract.
-
-If the user changes a material requirement after confirmation, increment the plan version, update the affected plan sections and confirmation sheet, and reconfirm the changed scope. Small reversible implementation choices do not require renewed approval.
+Keep the versioned plan in the project. If the user delegated selection and production, record the exact instruction and distinguish delegated scope from explicit version approval. Never invent a confirmation. Ask only when authority is missing or the user reserved approval. Respect the same boundary for changes. Use [the public preflight](references/public-preflight.md) for public_story. Authorization alone cannot approve content.
 
 ## Autonomous production after confirmation
 
@@ -97,6 +103,8 @@ Record assumptions in the project manifest and continue. Do not turn reversible 
 
 ## Required reads
 
+The list below is conditional on the work it governs. For localized work, select the affected reads and checks using [the revision policy](../cutcircuit/references/efficient-revisions.md) before following the full production contract. Cover/title-only work routes to `social-video-packaging` and does not restart video production. Reuse tool health results, unchanged source inspections, approved voice/captions and render checks when their dependencies are proven unchanged.
+
 1. Read [references/novice-intake.md](references/novice-intake.md) before asking production questions.
 2. Read [references/editorial-blueprint.md](references/editorial-blueprint.md) and [references/preproduction-plan.md](references/preproduction-plan.md) after the interview and before presenting the production plan.
 3. Read [references/automation-workflow.md](references/automation-workflow.md) before production.
@@ -117,24 +125,27 @@ Record assumptions in the project manifest and continue. Do not turn reversible 
 17. Read [references/motion-craft.md](references/motion-craft.md) before programming camera moves, animated overlays, kinetic typography, or multi-step scene motion.
 18. Read [references/regression-lessons.md](references/regression-lessons.md) before approving the opening, after every local repair, and before the final linear watch.
 19. For an explicit self-learning or continuous-optimization request, read [references/creator-learning-loop.md](references/creator-learning-loop.md). Keep observations, hypotheses, experiments, and confirmed rules separate; never silently generalize one creator's mannerisms into the house style.
-20. For this user's future business videos or “流水账 / 没重点 / 记不住” feedback, read [references/five-minute-focus-and-recall.md](references/five-minute-focus-and-recall.md). The 2026-09-09 house default is about five minutes including the outro. Scope one question before TTS; use a cut list and actual recall evidence, not a new-concept quota.
+20. Use [five-minute focus and recall](references/five-minute-focus-and-recall.md) for business lessons or explicitly five-minute instruction. A public-story complaint about list-like narration calls for a review of the first lost expectation and the next payoff under [public P0](../social-video-packaging/references/breakout.md).
 
 ## Production contract
 
-1. Complete the requirements interview, deliver the full professional pre-production plan, and receive explicit approval of its named version.
+1. Verify authorization and a versioned plan under Plan confirmation. Stop on a rejected editorial decision.
 2. Run `scripts/doctor.py --json`; surface only missing required tools.
 3. Save the approved plan contract using `assets/approved-brief.template.json`; consult `assets/approved-brief.example.json` when mapping plain-language answers. Record its version, approval statement, and plan artifact paths. Validate it, then create `video-project.json` with `scripts/init_project.py <project-dir> --subject <subject> --brief-file <file> --confirmed` plus the known audience, platform, and score-target options. The initializer must refuse unconfirmed or incomplete projects.
 4. Resolve `creative.program_type` and `creative.edit_model` before editing, then resolve the delivery identity: intro treatment, spoken-language subtitle policy, watermark, outro copy, voice, and music. Reuse established series defaults recorded in the confirmation sheet; never silently invent missing identity elements.
-5. Inventory all supplied assets before sourcing new media. Search YouTube only for a defined evidence or visual gap. For every selected video source, verify both metadata resolution and perceptual resolution from contact-sheet frames at multiple timestamps. A 1080p wrapper around visibly low-resolution footage fails the media gate.
-6. Execute the approved editorial blueprint: facts ledger, one-sentence viewer promise, knowledge gap, story spine, emotional curve, evidence map, beat sheet, paper edit, narration, source quotes, shot list, storyboard, and section order. Do not silently replace its central structure after approval.
-   Before voice generation, run an editorial-contribution pass. For every major source/evidence block, record: `证据说了什么`、`我们怎么看`、`这个判断改变什么`、`边界在哪里`. At least one non-trivial claim in each main chapter must be the program's own evidence-bounded interpretation or decision rule, clearly distinguished from the source speaker's words. Mere paraphrase, chronology, or neutral enumeration does not pass.
+5. Inventory supplied assets before sourcing new media: use existing indexes or incremental metadata within the named folders, then inspect promising candidates for actual gaps. Do not scan the entire library or transcode unselected raw videos. Search YouTube only for a defined evidence or visual gap. For every selected video source, verify both metadata resolution and perceptual resolution from contact-sheet frames at multiple timestamps. A 1080p wrapper around visibly low-resolution footage fails the media gate.
+6. Execute the approved editorial blueprint: facts ledger, one-sentence viewer promise, reason to keep watching, story spine, emotional curve, evidence map, beat sheet, paper edit, narration, source quotes, shot list, storyboard, and section order. Do not silently replace its central structure after approval.
+   Before voice generation, review editorial contribution for the selected format. For business courses, record `证据说了什么`、`我们怎么看`、`这个判断改变什么`、`边界在哪里` for major evidence blocks and require substantive evidence-bounded analysis in each main chapter. For public stories, check the authorized script against the original request. Run [public preflight](references/public-preflight.md) on the exact plain text going to narration. For new or editable copy, use the narrative loop: contribution may be meaningful selection, a clearer understanding of the person, consequential action, or earned emotional development. Do not insert a business lesson or opposing viewpoint merely to satisfy a chapter quota. Keep interpretations distinct from source quotations in either format.
+Before writing or revising editable Chinese narration, apply [the user-confirmed spoken-copy discipline](../social-video-packaging/references/spoken-copy-discipline.md). Delete redundant corrections/defenses after facts; keep material scope and attribution inside the factual sentence. A technically correct but repeatedly interrupting explanation cannot pass copy lock.
+
 7. Generate or resolve all voice tracks early; real audio duration owns the timeline.
+   中文配音按[停连与重心](references/tts-phrasing.md)保留逗号、完整句和语义段三层，先做同速相邻段对照，再按实测音轨排字幕与画面。
    For narration-led videos, preserve human breathing room. Reference ranges of 220–380 ms at sentence boundaries and 450–750 ms at paragraphs describe the TOTAL audible gap, never padding added on top of native pauses. Preserve approved natural cadence; do not force every boundary into a range or collapse every silence to zero. Preview consecutive sentences at normal speed and reject both dragging and rushed delivery.
    Never derive TTS cuts from estimated reading time. Build and validate a sentence-boundary ledger from the actual waveform/transcript, then trim only inside verified silence. Adjacent source ranges must neither overlap nor omit speech.
-8. Build a deterministic, seekable composition. Prefer HyperFrames; use another renderer only when the project or user explicitly requires it.
+8. Keep composition deterministic and seekable. Use local media tools for simple cuts or conversion, local-video-clips for source-led interviews, and read hyperframes for HTML compositions, complex animation or existing HyperFrames projects. Respect an explicitly chosen renderer.
    Treat motion as editorial emphasis, not decoration. Synchronize it to the narration and picture beats on one labeled timeline, use explicit start and end states, and keep the subject legible throughout the move.
 9. Render and inspect a compact risk reel before any full-length render. It must include the opening 30 seconds plus representative evidence, the densest explanation/caption state, a source↔narration seam, and the ending. Judge it as a first-time viewer and as a brand/technical gate; lock its accepted decisions before rendering the remaining chapters.
-   Use the intended final music/audio structure in that reel. Do not append silent technical-test seconds before the branded ending. The last spoken line, music continuation, and fixed outro must form one continuous viewing experience; measure any gap and fail an unintended pause over 0.75 seconds.
+   Use the intended final music/audio structure in that reel. Do not append silent technical-test seconds. The last spoken line, music continuation, and ending must form one continuous viewing experience; measure any gap and fail an unintended pause over 0.75 seconds.
 10. Render each chapter or hard scene group independently. Never make a 10-minute monolithic render the first meaningful QA surface.
 11. Run automated black/freeze/silence/media-window/layout checks on every segment. For generated narration, also run speech recognition or an equivalent listening check for noise, missing speech, repeated words, reference-prompt leakage, and caption drift. After any speech-boundary edit, audition from the preceding complete sentence through the following complete sentence at normal speed; waveform metrics alone cannot pass this gate.
 12. Assemble segments only after segment gates pass.
@@ -142,14 +153,18 @@ Record assumptions in the project manifest and continue. Do not turn reversible 
 14. Keep user-visible review to the three-round budget in `references/iteration-budget.md`: risk reel, full candidate, bounded repair. Run internal build/test/score passes before presenting each round. Stop early only when the release target passes. Never lower the target or weaken a fatal gate to force a pass.
 15. Deliver the final video, score report, provenance ledger, project manifest, and editable source.
 
+## 本账号常用配乐入口
+
+为硬核火星人选曲或复用配乐时，读取[用户确认的常用曲库与版本](../cutcircuit/references/house-music-library.md)。从稳定素材库取实际音频，保留正式曲名未确认的状态，遵守当次用户指定；不另建重复列表。
+
 ## Musk Method series defaults
 
 Apply these defaults to every `马斯克方法论` / `硬核火星人` episode unless the user explicitly overrides them:
 
-- Use the approved high-definition series intro or its latest approved revision. Do not silently redesign it.
+- For a public story, start on the most compelling real action, question or contrast permitted by the script. Use approved series intros only where required by that series or the user.
 - For every English source-audio passage, show the spoken English and its Chinese translation together, timed to the dialogue from the first spoken line through the last. Use the English audio or transcript for the English text. Check both languages in the exported video.
 - Keep the approved orbit-mark plus Chinese-only `硬核火星人` watermark visible and consistent across the main program. Use `assets/hardcore-martian-watermark-zh.svg` in the lower-right safe area; do not add an English watermark line or replace it with an upper-left label.
-- End with the fixed `硬核火星人` brand outro. Do not announce or invent a next episode.
+- End naturally with the story. The user’s 2026-10-23 instruction removes fixed brand outros by default; add one only when explicitly requested for the current video. Do not announce or invent a next episode.
 - Use the approved native Jianying voice (currently `利落男声`) where narration is required; do not substitute a cloned voice without explicit approval.
 - When the user confirms Jianying-native TTS, treat the provider choice as a hard requirement: create or update a Jianying text-reading draft and obtain native output. Do not silently fall back to CosyVoice, voice conversion, zero-shot cloning, Edge TTS, or another voice provider merely because it is easier to automate.
 - For Jianying narration, retain the approved natural cadence. Measure total audible gaps including native silence; never add 0.22–0.38 s / 0.45–0.75 s padding automatically. Repair excess gaps only with boundary evidence and continuous audition, then regenerate captions from the exact resulting timeline. Do not regenerate an already approved voice track merely to meet heuristic pause ranges.
@@ -157,14 +172,14 @@ Apply these defaults to every `马斯克方法论` / `硬核火星人` episode u
 - Build from original high-definition footage when available. Reject low-resolution, second-generation, repetitive, or semantically empty shots.
 - Treat familiarity as a picture defect for paid series: compare source-file and perceptual fingerprints with recent member episodes. Replace an overused source video even when selecting a nominally unused timestamp or crop; do not make recurring Tesla-factory, launch, landing, or interview footage the default connective tissue.
 - Default to a bright, clear house image. Apply source-specific exposure, gentle tonal contrast, restrained color, and output-size-aware sharpening in the order defined by `picture-quality.md`; never use a global dark wash or aggressive sharpening as a substitute for better footage.
-- Caption copy must come from one canonical narration/script manifest. Segment it by complete sentence or natural clause boundaries, never by equal duration or midpoint character count. Prefer one cue for a complete sentence; when it is visually too long, wrap that same cue to two lines instead of replacing it halfway through a clause. Before release, run `scripts/validate_caption_semantics.py` and compare every rendered caption entry character-for-character against the manifest after applying only explicitly approved style transforms. For the current `硬核火星人` series, remove the terminal Chinese full stop `。` from on-screen captions; do not remove or invent any other character. Any missing, duplicated, substituted, or high-risk mid-clause break is a release failure.
+- Caption copy must come from one canonical narration/script manifest. Segment it by complete sentence or natural clause boundaries, never by equal duration or midpoint character count. 视频字幕必须“一句话一行”，每种语言每个cue只显示一行，禁止显式换行和自动折行。长句按完整语义分句及实测语音边界拆成依次显示的单行cue；禁止按字数硬切或缩成难读小字。具体分段和单行验收见 `references/caption-segmentation.md`。 Before release, run `scripts/validate_caption_semantics.py --strict --require-timing CAPTIONS.json` (add `--bilingual` for English original dialogue) and compare every rendered caption entry character-for-character against the manifest after applying only explicitly approved style transforms. For the current `硬核火星人` series, remove the terminal Chinese full stop `。` from on-screen captions; do not remove or invent any other character. Any missing, duplicated, substituted, or high-risk mid-clause break is a release failure.
 - Treat declared file dimensions as insufficient proof of picture quality. Reject footage whose container reports 720p/1080p but whose visible source is an upscaled low-resolution recording, heavily compressed repost, blurred crop, or second-generation capture. Main-program footage must be visibly native 720p or better, with native 1080p preferred; legacy low-resolution footage is allowed only as a deliberately small evidence insert after explicit approval, never as a full-frame B-roll shot.
 
 Treat missing English-source subtitle coverage, a missing series watermark, an unapproved outro teaser, or deviation from the approved intro/voice as fatal release-gate failures for paid content.
 
 ## Release targets
 
-- Ordinary publishable self-media: no fatal issues and score `>= 9.0`.
+- Ordinary social video: no fatal issues and score `>= 9.0`. 硬核火星人公开视频另须独立传播与观看体验 P0 通过、完整观看和至少9.5制作分。
 - Paid content: no fatal issues and score `>= 9.5`.
 - Premium target: score `>= 9.8`, plus a full linear watch.
 - “专业剪辑师级”“顶级”“百万剪辑师式”等 quality requests: target at least `9.5`, require a full linear watch, and report evidence. Treat these as craft standards, never as a promise of views or virality.
@@ -190,18 +205,22 @@ Never describe an artifact as final when active fatal gates remain. Never claim 
 - Keep captions readable in silent viewing.
 - Align source-language captions to audible phrase boundaries, not just broad clip ranges. Treat perceptible subtitle delay, missing spoken-caption coverage, TTS noise, and inaudible narration as release-blocking defects.
 - Treat music as emotional structure and mix it under speech.
-- A review candidate longer than 30 seconds must demonstrate the approved music treatment unless the brief explicitly chooses silence. Verify the post-gain bed is audible, stable under speech, continuous across the last spoken line, and naturally faded through the fixed outro.
-- End by answering the opening question and leaving one repeatable conclusion. A cinematic series outro should normally breathe for 7–9 seconds, keep its hero footage moving for at least 6 seconds, and hold the final lockup for 0.8–1.2 seconds.
+- A review candidate longer than 30 seconds must demonstrate the approved music treatment unless the brief selects source sound or intentional silence. Check audibility and stability over planned music intervals. Respect an intentional cut to room tone or silence at the end.
+- End where the story earns its resolution, with a memorable action, image or judgment. Do not force a repeatable lesson or append a fixed 7–9 second brand outro. If the user explicitly requests an outro for this video, review its actual pacing and continuity with the last spoken line.
 - Prefer coherent taste, restraint, and brand identity over template spectacle.
 
 ## Efficiency and recovery
 
+- Use [the revision policy](../cutcircuit/references/efficient-revisions.md) to decide which reads, assets, renders, and checks are affected. Preserve mandatory acceptance; remove duplicate execution rather than lowering the standard.
+- Reuse fully read, unchanged skill instructions still available in context. After context loss or instruction changes, recover the missing requirements; a truncated read is incomplete. Read conditional references only when their trigger applies.
 - Cache transcripts, TTS, probes, thumbnails, and rendered segments by content hash.
+- Share one candidate-bound set of probes, decoded scans and contact sheets with the independent reviewer; do not run equivalent scans again per role. Producer and independent experiential review remain distinct; mechanical evidence reuse is not a substitute for actual listening/viewing.
 - Preserve successful segments across revisions.
 - Use versioned outputs; never overwrite the last approved artifact.
 - Keep a resumable state file after every major stage.
 - Tune render concurrency from available RAM; prefer stability over maximum workers.
 - For long videos, concatenate validated chapter renders and perform one final audio continuity pass.
+- Once the checks required for this change pass, deliver the authorized result. Broaden or repeat checking only for a new change, failure, missing evidence, wider dependency, or an explicit whole-video review request.
 
 ## Completion report
 
@@ -232,3 +251,7 @@ Rank candidates by relevance, authority, visual usefulness, recency when relevan
 本系列代码生成的解释场景禁止用“标题＋段落/要点列表”的纯文字幻灯片。文字淡入、逐字打字、卡片平移或装饰性光效不能替代视觉解释。真实人物、事件与工程素材优先；无法靠实拍解释的关系，用有因果动作的动画、动态图表、流程、时间线或结构演示，让变化本身表达信息。文字只作短标签、数字、来源或同步字幕。
 
 在分镜台账记录每个解释场景的对象、动作、变化与结果，以及为何需要图解；逐场记录纯文字解释时长，本系列目标为0秒。设计图解不能为了凑占比而连续替换真实素材；优先降低不必要的全屏解释段。首轮风险样片必须包含中段最密集的图解，检查正常速度下是否能看懂变化。审片若发现纯文案幻灯片，按P1返修，不能以动画数量或炫酷转场抵消。标题钩子、常规字幕与已批准品牌片尾不计作解释幻灯片。
+
+## Candidate construction versus release acceptance
+
+If the user explicitly asks to continue making a video despite unavailable actual listening/viewing, read [references/candidate-production.md](references/candidate-production.md) and use its narrow candidate route. Never misrepresent unverified perception as passed.

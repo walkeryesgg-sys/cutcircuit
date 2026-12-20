@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -84,27 +85,46 @@ def main() -> int:
 
     if scorecard.is_file():
         score_text = scorecard.read_text(encoding="utf-8")
-        compliance = re.search(r"合规闸门[：:]\s*(PASS|FAIL|REVIEW)", score_text, re.I)
-        total = re.search(r"公众号总分[：:]\s*(\d{1,3})\s*/\s*100", score_text)
-        title_first_screen = re.search(
-            r"\|\s*标题与首屏兑现\s*\|\s*(\d{1,2})\s*\|\s*20\s*\|",
-            score_text,
-        )
-        learning = re.search(r"\|\s*学习价值\s*\|\s*(\d{1,2})\s*\|\s*20\s*\|", score_text)
-        evidence = re.search(r"\|\s*证据与边界\s*\|\s*(\d{1,2})\s*\|\s*20\s*\|", score_text)
-        rounds = re.search(r"修订轮次[：:]\s*(\d+)", score_text)
-        if not compliance or compliance.group(1).upper() != "PASS":
-            errors.append("content compliance gate must be PASS")
-        if not total or int(total.group(1)) < 85:
-            errors.append("official-account content score must be at least 85/100")
-        if not title_first_screen or int(title_first_screen.group(1)) < 16:
-            errors.append("title and first-screen payoff must be at least 16/20")
-        if not learning or int(learning.group(1)) < 16:
-            errors.append("learning value must be at least 16/20")
-        if not evidence or int(evidence.group(1)) < 16:
-            errors.append("evidence and boundaries must be at least 16/20")
-        if not rounds or int(rounds.group(1)) > 3:
-            errors.append("revision rounds must be recorded and no greater than 3")
+
+        def field(label: str) -> str:
+            pattern = rf"^[ \t]*(?:[-*][ \t]+)?{re.escape(label)}[ \t]*[：:][ \t]*(.*)$"
+            matches = re.findall(pattern, score_text, re.M)
+            return matches[0].strip() if len(matches) == 1 else ""
+
+        for label in ("合规闸门", "无AI腔检查", "读者视角与连续阅读"):
+            if field(label).upper() != "PASS":
+                errors.append(f"{label} must be PASS")
+        if article.is_file():
+            digest = hashlib.sha256(article.read_bytes()).hexdigest()
+            if field("正文SHA256").lower() != digest:
+                errors.append("正文SHA256 missing or stale, review the current article")
+
+        sections = re.findall(r"^##[ \t]+公众号评分[ \t]*\n(.*?)(?=^##[ \t]|\Z)",
+                            score_text, re.M | re.S)
+        table = sections[0] if len(sections) == 1 else ""
+        rows = [
+            line.strip()[1:-1].split("|", 3)
+            for line in table.splitlines()
+            if line.strip().startswith("|") and line.strip().endswith("|")
+        ]
+        subtotal = 0
+        for label in ("标题与首屏兑现", "持续阅读", "阅读爽感与作者判断", "自然传播", "证据与边界"):
+            found = [[c.strip() for c in row] for row in rows if row[0].strip() == label]
+            if len(found) != 1 or len(found[0]) != 4:
+                errors.append(f"expected one score and evidence row for {label}")
+                continue
+            _, points, maximum, proof = found[0]
+            if maximum != "20" or not re.fullmatch(r"1[6-9]|20", points):
+                errors.append(f"{label} must be 16–20 out of 20")
+            else:
+                subtotal += int(points)
+            if proof.strip("| ") in {"", "...", "…", "待填", "待核实", "<证据>", "-"}:
+                errors.append(f"missing evidence for {label}")
+        total = re.fullmatch(r"(\d{1,3})\s*/\s*100", field("公众号总分"))
+        if not total or int(total[1]) != subtotal or subtotal < 85:
+            errors.append("公众号总分 must equal the five scores and reach 85/100")
+        if not re.fullmatch(r"[0-3]", field("修订轮次")):
+            errors.append("修订轮次 must be 0–3")
 
     if errors:
         print("INVALID")

@@ -2,6 +2,7 @@
   "schema_version": 2,
   "preproduction": {
     "plan_version": "v1",
+    "copy_mode": "",
     "status": "approved",
     "approval_statement": "",
     "artifacts": {
@@ -47,7 +48,7 @@
     "intro": "",
     "captions": "",
     "watermark": "",
-    "outro": "",
+    "outro": "故事自然收束，无独立品牌片尾",
     "voice": "",
     "music": "",
     "cover": ""

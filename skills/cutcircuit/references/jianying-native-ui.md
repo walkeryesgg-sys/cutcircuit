@@ -12,6 +12,8 @@ Verified on 2026-09-08: Jianying 11.4, macOS 14.7.6 Intel, app `VideoFusion-macO
 
 ## Generation sequence
 
+For a localized edit, apply [efficient-revisions.md](efficient-revisions.md): generate only changed text units, preserve approved native media, and bound retries by observed UI state. Do not restart whole-script TTS merely to add an outro sentence.
+
 1. Freeze the complete script as stable semantic IDs. Prepare an **acquisition-only** SRT with enough time for each unit to be generated. Clearly label it not for delivery timing.
 2. In 文本 → 导入本地字幕, import this SRT. In the native macOS picker, Cmd-Shift-G opens a nested “go to folder” sheet. Wait for that sheet to exist before entering a directory.
 3. If paste/keystroke does not visibly change the path, do not keep submitting blindly. The tested recovery was Accessibility `set value` of the nested sheet's text field to the absolute directory, followed by Return, waiting for the actual directory listing, selecting the SRT, and clicking the visible `导入` button. Reacquire the AX hierarchy each time; do not hard-code stale nested indices.

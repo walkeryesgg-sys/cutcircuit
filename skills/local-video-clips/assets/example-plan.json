@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "clip_id": "clip-01",
+  "title": "替换为源片支持的具体标题",
+  "canvas": {"width": 1280, "height": 720, "fps": 30},
+  "editorial": {
+    "viewer_reason": "填写陌生观众为什么关心",
+    "promise": "填写开场承诺",
+    "payoff": "填写哪句原话或反应让人过瘾、如何兑现及源时间",
+    "share_reason": "填写谁会把哪一刻发给谁、会说什么（假设）",
+    "context_check": "填写核对的上下文及保留的限定条件",
+    "openings": [
+      {"source_start": 0, "idea": "填写第一种真实开头"},
+      {"source_start": 4, "idea": "填写另一种结构的真实开头"}
+    ],
+    "opening_choice": "比较两个入点后的首次回报、最可能退出处和必要上下文，再填选择理由"
+  },
+  "intervals": [
+    {"start": 0, "end": 4, "why": "填写此段承担的内容作用"},
+    {"start": 8, "end": 12, "why": "填写内容进展", "join_reason": "填写删去4至8秒不改变原意的理由"}
+  ]
+}

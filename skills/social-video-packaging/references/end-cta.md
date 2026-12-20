@@ -1,60 +1,39 @@
-# End-of-video homepage CTA rotation
+# 结尾创作与可选互动
 
-Use this module for public-facing 硬核火星人 narration. Its goal is to move an interested viewer into the profile to watch more videos, not merely collect likes or follows.
+本页统一硬核火星人公开视频的收束与互动。适用新稿、结构重写、分镜和复核。只改字幕或封面不扩大范围。原声不得篡改或拼出新意思。会员、课程、指定形式遵循各自用途。题材例子和模板不能新增硬性门槛。
 
-## Selection rules
+## 让最后一幕改变观众对前面的理解
 
-1. Select exactly one eligible CTA at random for each script.
-2. When recent outputs are available, exclude the CTA used in the previous three videos before selecting. Never use the same CTA in consecutive videos.
-3. Adapt only the bracketed topic words. Preserve the natural spoken rhythm; do not stack a second “点赞、关注、转发” command.
-4. Integrate the CTA into the final 1–2 sentences after the video's earned conclusion. Make it sound like the next chapter of the same worldview.
-5. Keep the final CTA to roughly 20–45 Chinese characters when possible. Remove it if it creates a tonal break, repeats the preceding sentence, or makes the ending feel like an advertisement.
-6. Skip by default for `member_original`, solemn interview/source excerpts, memorial or tragedy content, and any explicit no-CTA request.
-7. The preferred action is “进入/点进主页继续看”. Mention following only as a secondary action when it sounds natural.
+保护科学严谨、文学浪漫和探索精神。宏大要有具体支点，浪漫要有真实铺垫，价值观要能从行动和后果中看出来。同一个火星梦可以反复讲。旧瓦能讲一次次验证的耐心，失败能讲承担风险，跨年采访能讲承诺和行动之间的距离。每次都要增加一层属于本期的认识。作品可以热烈、幽默、克制，也可以承认失败或不知道。不能保证每次都独特，不靠轮换形式伪造新鲜感。
 
-## Rotation bank
+先从原件找物件、矛盾、情绪或一句值得重听的话，有一处好支点就能开始。利用已有两版讲法的结尾做竞争，不另加轮次。写出实际尾句或最后可用的镜头、声音。试一条停在事实或动作上的路，再想想，往远处看一眼能否让刚才的细节更有分量？能就写出来，不能就选另一种合适的表达。若只有一段完整原声，可比较前置背景与停留时机，保护原句。用户锁定结尾时只在指定范围内优化。
 
-### A — direct and warm
+### 十二种可组合的办法
 
-喜欢这类硬核内容，可以点进我的主页。那里还有更多马斯克、SpaceX 和火星故事，等你继续看。
+|方向|具体怎么写或剪|
+|---|---|
+|梦想升华|从已做到的一小步望向未实现的远景，落回那个承担难度的实物。|
+|人性升华|把本来可以选的轻松道路和真正付出的代价并排，让观众感受选择。|
+|认知升华|用本期发现重新解释一个普通现象，让观众能够推想条件改变后的结果。|
+|首尾呼应|重现第一句或第一镜，第二次看时带着新证据。无需逐字复读。|
+|时间反差|同一件事取两个日期，交代中间改变做法的一步。|
+|细节落地|收在只属于这件事的物件、动作，或观众明天就能试的一句具体问法。|
+|悬念留白|说明已知边界，留下确实未知、将来可检验的一件事。|
+|现实反转|把曾经合理的预期与真实结果相邻呈现，保留适用条件。|
+|原声收尾|用能独立听懂的原话和当时反应收束，旁白让开。|
+|幽默收尾|让观众先看懂误会，再露出徒劳的小动作，不解释笑点。|
+|开放思考|把不同选择各自的代价讲明白，允许观众自己判断，也允许不提问。|
+|无声画面|信息已讲清时用最后一个动作或构图留出余味，不强行配末句。|
 
-### B — curiosity continuation
+### 如何判定，先看所得再决定长短
 
-如果你也想看懂马斯克下一步在做什么，点进主页。我们从地球出发，一路看到火星。
+- **承诺**。先兑现核心问题。承诺给出答案却证据不足，先补证或收窄开头。只在事实确实未决时保留悬念。愿望、比喻和推演不得写成已经发生或当事人动机。
+- **删减**。读完或看到自然落点再试删。若删掉的是独有的新理解、感情或原声余韵，保留。若删掉的只有重复解释，停在更早的一拍。不能把“收住”解释为交代完事实就切断。
+- **交换**。用同类旧片替换最后一段。若换后毫无损失，且没有实质新意或情绪呼应，重写。相同主题、相似词语、同一意象本身不构成违规。换个名词仍然通用的宏愿也不能过关。
+- **落地**。按选中的路径核对最后镜头与声音，检查字幕、配乐、导流会不会覆盖它。文字冷读不能证明视听效果。
 
-### C — unfinished story
+隔热瓦练习，假定只核实了两块瓦曾经飞过又再次装船。近景可落在同一块瓦两次装船的记录上。远景可以这样想，“要是有一天，去火星的人也能坐上一艘飞过的船，我会想起这两块旧瓦。那时候，工程师能再送上天的，还只是船身上的这两小块。”后句把再次装船扩大为已能复飞，还暗示没有其他复用件。两者都无证据，须删改。可保留的表达是“我想象过一艘飞过许多次的船，载着人去火星。今天在这艘船上，我能指给你看的，是两块又装了回去的旧瓦。”这是条件练习，不是史实或已放行口播。禁止补写打捞地点、复飞结果或未核实的唯一性。
 
-这只是故事的一小段。点进我的主页，还有更多硬核科技和火星计划，接着讲给你听。
+### 互动单独判断
 
-### D — knowledge promise
-
-想把这些技术背后的逻辑真正看懂，主页里还有更多深度拆解。欢迎继续认识硬核火星人。
-
-### E — worldview invitation
-
-地球人的答案到这里，火星人的问题才刚开始。点进主页，我们继续往更远的地方看。
-
-### F — next discovery
-
-别让好奇心停在这一条。点进我的主页，下一段关于马斯克和未来科技的故事已经在那里了。
-
-### G — compact brand close
-
-喜欢我的视频，就点进主页看看。更多硬核内容，带你一起看懂马斯克，也看见火星。
-
-## Topic-sensitive choice
-
-- Prefer A, C, or G for broad public stories and new viewers.
-- Prefer B or D for analysis, business, engineering, and first-principles topics.
-- Prefer E for spaceflight, Mars, civilization, and future-facing endings.
-- Prefer F for fast-paced news, short videos, and strong serial-content momentum.
-
-Randomize within the eligible group. Topic fit is a gate; randomness chooses among the versions that fit.
-
-## Reject these patterns
-
-- “点赞关注不迷路” and other generic creator clichés.
-- Three or more actions in one sentence, such as like + comment + follow + share + profile.
-- False scarcity, fake benefits, giveaways, or promises that the profile cannot fulfill.
-- A sudden brand slogan after a solemn or emotionally complete final line.
-- Repeating the exact title, cover hook, or opening promise in the CTA.
+有分享理由不等于要求转发。用户供稿配片保留原有尾问、关注引导和署名，不因以下创作建议改词。自主创作可以零引导。仅在符合委托且对观众有实际价值时，整段最多一个自然动作。讨论须具体，主页续看须有已核实的相关内容。不要机械轮换、绑定立场、叠加关注或在完整情绪后追加运营话术。若引导破坏原声、笑点或余味，省略。明确要求的引导可提前自然融入，或在委托允许时放进发布描述。标题、说明栏和片内各按用途处理，不拆散多项索取来规避限制。模板中的 CTA 可填“无”。

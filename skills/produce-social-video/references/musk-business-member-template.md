@@ -6,7 +6,7 @@ Use this template for `硬核火星人 / 马斯克商业解读` paid episodes. I
 
 - `program_type`: `member_original`
 - Default `edit_model`: `narration_led_montage`; use `hybrid_evidence_lesson` when primary-source audio materially advances the argument.
-- House default duration, updated by the user on 2026-09-09: approximately 5 minutes including the fixed outro, superseding 10–12 minutes. Read [five-minute-focus-and-recall.md](five-minute-focus-and-recall.md) and lock scope before TTS. An opening sample uses the approved opening without compressing the whole argument into it.
+- House default duration, updated by the user on 2026-09-09: approximately 5 minutes including the ending (no default outro), superseding 10–12 minutes. Read [five-minute-focus-and-recall.md](five-minute-focus-and-recall.md) and lock scope before TTS. An opening sample uses the approved opening without compressing the whole argument into it.
 - Premium target: `>=9.8/10`, zero fatal gates, independent rescore, and a completed normal-speed linear watch.
 - Paid value must come from accounting reconstruction, unit economics, incentives, capital allocation, control, scenario analysis, or falsifiable predictions—not public facts rearranged into a list. Choose the mechanism needed for this episode; these are alternatives, not a mandatory multi-topic checklist.
 

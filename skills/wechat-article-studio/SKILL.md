@@ -1,11 +1,21 @@
 ---
 name: wechat-article-studio
-description: "Create and self-audit complete WeChat content packages: evidence-based Chinese writing, low-AI-tone editing, headline candidates, final title, summary, concise 2.35:1 cover, new-account distribution assessment, WeChat Channels adaptation assessment, compliance gates, automatic revision, and Obsidian archiving. Use when asked to 写公众号文章、重写公众号、制作公众号或视频号系列、评估内容质量、生成标题摘要封面、整理微信发布资产，especially for the MuskKnowledgeLab vault."
+description: "公众号单篇选题、写作、改稿、审稿、标题摘要封面与完整文章包，用于公众号破圈传播、读者体验、证据与合规复核、视频号改编潜力评估及 Obsidian 归档。指定多稿竞赛另配 wechat-article-selection。按请求范围工作。"
 ---
 
 # WeChat Article Studio
 
-Produce a publishable article package, not a lone Markdown file.
+## 公开文章的创作 P0（2026-12-20）
+
+以传播性、读者读得爽、争取推荐和破圈爆款为最高创作目标。选题先看圈外人凭什么点开，写作让读者一路有期待、有回报，读完有一句话想发给具体的人，能记住这个账号的判断。资料、专业度、文笔、配图都服务这个目标。事实、授权、合规和既有核验是边界。平台权重不猜，实际传播看同账号可比数据。
+
+先读 [传播与阅读体验](references/viral-content-contract.md)。普通单篇在本技能内完成，用户指定每日编稿或多稿竞赛才加用 wechat-article-selection。公众号按信息流、朋友圈、手机首屏和连续阅读设计，视频号改编另评。
+
+- 完整新稿默认成包。只要选题、审稿、正文、标题、配图、排版或局部编辑时，只执行对应步骤，保留其适用的核验。只评估时给具体诊断，未经授权不改稿。没有全文就注明未核范围。
+- “用这篇”“按原稿排版”“做爆款封面”均保留正文、立场、语气、顺序和互动。发现实质风险单列原句和最小修正建议。不得借评分、自动修订或 Humanizer 改动范围外内容。
+- 新写或明确授权改写时，先找原稿最抓人的一句、情绪和作者判断。改后与原段连读比较，若只是更平顺却丢了劲，恢复有事实支撑的强处。教程、专业解读按明确委托兑现。写作不授权上传或发布。
+
+以下完整流程、文件、分数和封面要求适用于整包任务。
 
 ## 公众号正文的来源呈现（用户要求，2026-10-04）
 
@@ -61,10 +71,7 @@ column as a professional aerospace account. The default reader is an
 entrepreneur, product manager, business researcher, or a general reader who is
 curious about Musk but does not need an aerospace lecture.
 
-The central promise is: explain how a distant vision is turned into a customer,
-cost structure, cash-flow source, organisational capability, and repeated
-experiment. A rocket, engine, orbital refuelling, the Moon, or Mars may appear
-only when it explains one of those business decisions.
+让圈外人从一次选择、一次失败或一个看得见的细节进入，追到它改变了谁的成本、机会或命运。商业判断留在故事里。工程奇观、幽默和人物细节能让人更在意结果时，保留它们。
 
 Before drafting, state the article's single **business question**. It should be
 one of the following, or equally concrete:
@@ -78,12 +85,7 @@ one of the following, or equally concrete:
 
 ### Business-first evidence and writing rules
 
-- Open with a consequential decision, customer, order, cash constraint, failed
-  attempt, or measurable cost—not with a technical definition or vehicle
-  specification.
-- Translate every necessary technical paragraph into its commercial consequence:
-  cost, speed, reliability, customer value, capital requirement, or operational
-  cadence. Delete the paragraph if it cannot answer one of these.
+- 试读一个最有冲击力的真实细节和一个有分量的选择，看哪个更能把陌生人带进同一个商业问题。技术只解释到足以改变读者对这件事的判断。
 - Distinguish verified operating results from company targets, investor claims,
   long-range forecasts, and editorial inference. Never use valuation, promised
   unit cost, or a launch date as proof that a model has already worked.
@@ -92,7 +94,7 @@ one of the following, or equally concrete:
 - Do not turn Musk into either a hero myth or a settled fraud narrative. State
   the strongest verifiable fact, then show the decision, trade-off, and remaining
   uncertainty.
-- For a technical-historical story, the current-event anchor must illuminate the
+- For a technical-historical story, any current-event anchor used must illuminate the
   business decision in the past. Do not use a generic launch or space headline
   merely to gain traffic.
 
@@ -114,7 +116,7 @@ or a surrounding fact-to-inference transition.
 
 Use this narrative progression when it fits the source:
 
-`concrete scene → abnormal detail → who benefits / pays / bears risk → business mechanism → harder constraint or consequence → reader's decision rule`
+`concrete scene → abnormal detail → who benefits / pays / bears risk → business mechanism → harder constraint or consequence → earned judgment or emotional payoff`
 
 - Use a person, founder, or public controversy as the **carrier of system
   pressure**, not as a biography or gossip endpoint. Show how the person's
@@ -123,13 +125,7 @@ Use this narrative progression when it fits the source:
 - In the opening, place a scene or consequential action before context; follow
   it with one measurable or observable contradiction, then the article's real
   business question. Do not open with a sector overview.
-- Each section must add one link to the incentive chain or test the article's
-  central explanation. Do not file facts under generic headings such as
-  “背景”“技术”“市场”“总结” when the later section does not change the reader's
-  understanding of the earlier one.
-- Translate one key mechanism into one memorable, accurate image or analogy,
-  then support it with concrete evidence. Do not substitute a slogan or a
-  metaphor for causality.
+- 每节让人更在乎结果、看懂选择的代价，或重新理解前文。删掉只为覆盖知识面的材料。比喻有用才留，不能用比喻冒充因果。
 - Close on an earned judgment connected to the event or decision. Do not force
   an exercise or advice list onto a person-led story; use practical next steps
   when the article has established that reader promise.
@@ -143,14 +139,11 @@ In the story/distribution contract and self-check, add:
    product → recurring service revenue;
 3. `technical_minimum`: the technical fact needed to explain that chain, plus
    what has not yet been verified;
-4. `share_use`: the specific founder, operator, or researcher who could use the
-   article to explain a real business trade-off.
+4. `share_use`: 哪位读者会把哪个细节或判断转给谁，配一句什么话，圈外的朋友为什么也会点开。
 5. `editorial_judgment`: the account's one-sentence interpretation, the fact
    anchors that support it, and wording that makes clear it is interpretation.
 
-For this column, a package cannot pass merely because its science is accurate.
-It must let a non-aerospace reader retell one business mechanism or decision
-rule after reading.
+让不懂航天的人也能说出这笔账里最让他意外的选择或后果，认得出作者对此的判断。不要硬接一条管理课心得。
 
 ## Legal and platform compliance priority (user requirement, 2026-09-12)
 
@@ -158,24 +151,22 @@ Every article must comply with applicable Chinese laws and current WeChat Offici
 
 ## Engagement and revenue workflow (user feedback, 2026-09-12)
 
-For every WeChat article, read [engagement-and-revenue-loop.md](references/engagement-and-revenue-loop.md) before choosing the angle and again at final review. Design an evidence-backed disagreement or consequential choice, a concrete emotional stake, and complementary title, opening, cover text and inline-image captions. Give readers a substantive reason to comment and a distinct reason to share. Use fair, task-specific comparisons when relevant; do not require national comparisons or manufacture hostility. Add the reference's fields to publish metadata and the self-check. After publication, assess comparable-window revenue, reading, sharing and comment quality separately; distinguish reported observations from causal hypotheses. Apply Humanizer to every new or rewritten article before final fact and image-caption verification.
+For every full WeChat article, read [engagement-and-revenue-loop.md](references/engagement-and-revenue-loop.md) before choosing the angle and again at final review. Design an evidence-backed surprise, disagreement or consequential choice, a concrete emotional stake, and complementary title, opening, cover text and inline-image captions. Give readers a substantive reason to comment and a distinct reason to share. Use fair, task-specific comparisons when relevant; do not require national comparisons or manufacture hostility. Add the reference's fields to publish metadata and the self-check. After publication, assess comparable-window revenue, reading, sharing and comment quality separately; distinguish reported observations from causal hypotheses. Apply Humanizer to every new or rewritten article before final fact and image-caption verification.
 
 ## Workflow
 
-1. Read the source material, relevant subtitles, existing series plan, the current account's available performance feedback, and a relevant **current-event anchor**. Do not invent an algorithm weight or diagnose a weak post as “limited” without evidence.
-2. Verify the current-event anchor before using it: record its source, event date, and the precise causal question that connects it to the historical material. A hot topic may open the article only when the past event genuinely explains, complicates, or tests what is happening now; never use an unrelated hot topic as a click hook.
-3. Define the platform, reader, one reader problem, one learning outcome, and one distribution action: **公众号** = click/read/save; **视频号** = stop/watch/share with a specific friend. Never treat one script as automatically native to both platforms.
-4. Build a story and distribution contract before drafting. Read [story-contract.md](references/story-contract.md) and [viral-content-contract.md](references/viral-content-contract.md). Complete its **标题—首屏合同**: the reader's real question, the exact verifiable fact that earns the click, the first-120-character payoff, and the factual turn into the historical story. Then state the article's continuing question sequence, emotional recognition, and natural share use. If evidence cannot supply a protagonist, concrete goal, obstacle, consequential choice, and verified turn, do not disguise an observation essay as story; change angle or collect evidence.
-   - For a commercial, entrepreneur, platform, or public-figure story, also read [creator-benchmark-playbook.md](references/creator-benchmark-playbook.md) and complete its pre-draft contract and paragraph ledger. This is required when the article asks readers to accept an account-level interpretation, not merely learn facts.
-5. Write or revise `article.md` using [writing-style.md](references/writing-style.md). Treat the title and first screen as the article's primary click-and-retention unit, not a packaging task added after drafting. Use the model only for evidence and structure first; then perform a Chinese-native editorial pass before considering the draft publishable.
-4. Generate five materially different headline candidates.
-5. Select one final title using accuracy first, then curiosity and specificity.
+1. 先读材料、相关字幕、系列计划和可用反馈。写清核心读者、可能被带进来的陌生人、他们今天在意的同一个问题。使用热点时核实日期与来源，说明它如何改变本篇的判断。旧事本身有吸引力就直接写。
+2. 动笔前按[传播与阅读体验](references/viral-content-contract.md)比较切口，记录标题—首屏、继续读的理由、最过瘾的一处、自然分享场景。人物故事按[故事合同](references/story-contract.md)查证选择与后果。评论、观察、调查和教程按自己的承诺推进，不虚构人物弧线。
+   - 商业、创业者、平台或公众人物观点稿另读[商业叙事手册](references/creator-benchmark-playbook.md)，完成写前判断和段落台账。复用现有记录。
+3. 按[写作规范](references/writing-style.md)写五个不同点击动机的标题，给最强两题各试一段首屏。先淘汰误导，再比较哪组第一屏就有实质回报，下一屏还想读，读完值得转。记下取舍。专项竞赛沿用已比选锁定的标题，数量以专项或用户指定为准。
+4. 写正文后，从陌生读者角度连读标题、首屏和下文。圈出最可能退出的原句，尝试删掉、前移关键发现或换叙事角度，再对比前后。后半程须兑现更深的期待。若只剩知识罗列，回到选题和结构。
+5. 定稿前回查正文兑现、标题、摘要与封面一致性，保留有证据的作者声音。在授权范围内完成 Humanizer 和事实复核。
 6. Generate:
    - one 60–100 Chinese-character description;
    - one 4–10 Chinese-character cover line;
    - three keywords;
    - a recommended publish status and series position.
-7. Write all choices and reasoning to `publish-metadata.md`.
+7. Write all choices and reasoning to `NN-chinese-title-发布信息.md`.
 8. Create the cover prompt before rendering. Follow
    [cover-rules.md](references/cover-rules.md).
 9. Invoke `baoyu-cover-image` in quick mode with:
@@ -191,10 +182,7 @@ For every WeChat article, read [engagement-and-revenue-loop.md](references/engag
    - score the article and its new-account fit;
    - score its WeChat Channels adaptation potential separately;
    - write the evidence-backed scorecard to `NN-chinese-title-内容自检.md`.
-13. If the compliance gate fails or the total is below 85, revise the weakest
-    dimensions and rescore. Run at most three full revision rounds. Never change
-    quotations, dates, numbers, source meaning, or evidentiary boundaries merely
-    to improve a score.
+13. 按质量闸门处理未通过项，最多三轮，重审实际改动。重大事实或结构问题回到材料或选题，禁止为了提分改变原意、引语、日期、数字或证据边界。
 14. Validate the package with `scripts/validate_package.py`. A package without a
     passing self-check is invalid.
 15. Report paths, final score, revision count, remaining risks, and validation
@@ -217,7 +205,7 @@ the following:
   framework, or “this article will explain” setup.
 - Use natural Chinese subject–verb order. Delete translated connectors such as
   `事实上`、`值得注意的是`、`换句话说` when they merely simulate reasoning.
-- Replace at least three abstract labels with observable actions, dialogue,
+- Replace distracting abstract labels with observable actions, dialogue,
   objects, or consequences. Do not fabricate first-hand scenes.
 - Keep only one main inference per section. Do not stack definition, evidence,
   caveat and generic advice into one long paragraph.
@@ -252,10 +240,7 @@ not as three versions of a theme.
 - **Title:** name the actor and the reader's question; add the amount, time,
   consequence, or constraint that makes the cover action meaningful. It must
   remain factually defensible.
-- **Opening:** within the first 120 Chinese characters, state the exact
-  verifiable fact behind the action and the mechanism that prevents a false
-  inference. Do not delay the answer with background, slogans, or a second
-  abstract paraphrase.
+- **首屏** 在前120字给出直接回应标题的可核验事实和第一份回报。必要限定就地说清。让下一层问题从这件事里长出来，别把所有背景、机制和结论硬挤进开头。
 
 Before rendering a cover, write this three-part chain in publish metadata and
 audit it as a single mobile-feed unit. Reject the package when any link can be
@@ -312,21 +297,21 @@ Keep `title`, `description`, and `cover_text` semantically aligned but not
 identical:
 
 - `title`: earns the click without overstating the article.
-- `description`: tells the reader what they will understand or be able to do.
+- `description`: adds a concrete reason to care about the story.
 - `cover_text`: one visual idea readable on a phone.
 
 ## Publish metadata
 
-`publish-metadata.md` must contain:
+`NN-chinese-title-发布信息.md` must contain:
 
 - final title;
-- five title candidates;
+- five title candidates by default, or the commissioned comparison set;
 - description;
 - cover text;
 - three keywords;
 - target reader;
-- learning outcome;
-- evidence used with video IDs and timestamps;
+- reader payoff, likely point of exit, share scenario and distinct author judgment;
+- source evidence, with IDs and timestamps for video sources;
 - cover design decisions;
 - pre-publication checklist.
 - final quality score and compliance status;
@@ -349,9 +334,7 @@ Rules:
   inference separately.
 - Revise content, title, summary and cover copy as needed, then rescore from
   scratch; do not merely edit the numeric score.
-- Require `PASS` for compliance and at least `85/100` overall, with title and
-  first-screen payoff at least `16/20`, learning value at least `16/20`, and
-  evidence at least `16/20`.
+- 完整包按 [评分表](references/content-quality-gate.md)核查五项各至少 16/20、总分至少 85/100 和全部硬门槛。评分仅供诊断，不能覆盖实际阅读失败。
 - If three rounds still fail, stop and report the unresolved defect instead of
   claiming completion.
 
@@ -365,7 +348,7 @@ Rules:
 
 Do not call the package complete unless:
 
-- the reader can state or perform one new thing after reading;
+- 能指出标题兑现、持续阅读、中后段读得过瘾的原文，以及谁会转述什么、为什么愿意再读这个作者；
 - important claims trace to source material;
 - historical numbers include date and context;
 - the opening presents a concrete tension within 120 Chinese characters;
@@ -393,4 +376,4 @@ Do not call the package complete unless:
 
 ## Humanizer final editorial pass (user preference, 2026-09-09)
 
-For article polishing, read and apply `<installed-humanizer>/SKILL.md` after evidence and structure are settled. Use embedded mode, keep supported facts and author judgments, and recheck citations, quantities and scope after editing. Do not equate stylistic cleanup with fact checking or a guaranteed AI-detector result. Preserve the Chinese-native editorial gate and this package workflow.
+For authorized prose editing only, read and apply `<installed-humanizer>/SKILL.md` after evidence and structure are settled. Use embedded mode, keep supported facts and author judgments, and recheck citations, quantities and scope after editing. Do not equate stylistic cleanup with fact checking or a guaranteed AI-detector result. Preserve the Chinese-native editorial gate and this package workflow.

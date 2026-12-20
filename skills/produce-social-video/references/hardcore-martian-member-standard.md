@@ -20,7 +20,7 @@
 6. Cases and limits: show when the idea works, fails, or needs qualification.
 7. Transfer: give a repeatable question, framework, or exercise.
 8. Resolution: answer the opening question in one memorable sentence.
-9. Fixed brand outro: no promotion and no next-episode preview.
+9. Natural ending: no promotion and no next-episode preview.
 
 ## Picture and edit identity
 
@@ -41,7 +41,7 @@
 - The watermark contains the orbit mark and Chinese text `硬核火星人` only. Do not add `HARDCORE MARTIAN`, `MUSK ORIGINALS`, an episode label, or another permanent logo line.
 - Keep it fixed in the lower-right safe area throughout the main program at the asset's built-in size, coordinates, and opacity. Do not move it to the upper-left or reconstruct it with ad-hoc CSS.
 - Verify it at the start, midpoint, and end of every materially different scene style, including visibility against bright and busy backgrounds.
-- Use the fixed series outro; do not invent next-episode copy.
+- End on the story unless the user requests an outro; do not invent next-episode copy.
 
 ## Captions and narration
 
@@ -61,7 +61,7 @@
 
 - Keep narration and original speech consistently intelligible; music must not mask consonants, sentence endings, or room-tone evidence.
 - Keep the normal music bed stable. Do not pump it up and down around every phrase; use controlled changes only at section transitions and the ending.
-- The risk reel must already demonstrate the intended music identity. The last spoken line must hand directly into the fixed outro with the bed continuing underneath; any unscripted pre-outro silence longer than 0.75 seconds is a failed ending gate.
+- The risk reel must already demonstrate the intended music identity. The last spoken line must hand directly into the ending (no default outro) with the bed continuing underneath; any unscripted pre-outro silence longer than 0.75 seconds is a failed ending gate.
 - Normalize the selected music asset to the delivery sample rate before assembly. If it is shorter than the program, create a tested crossfade loop with no level jump or exposed seam; permit only intentional opening and ending fades while the normal bed remains at one fixed gain.
 - Preserve meaningful original sound in launches, factories, demonstrations, reactions, and interviews.
 - For the assembled online master, review around -16 LUFS integrated with true peak at or below -1 dBTP; treat platform delivery needs and source dynamics as final authority rather than forcing destructive normalization.

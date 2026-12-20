@@ -9,17 +9,24 @@ CutCircuit is a Codex plugin for evidence-led video production. Its original vid
 - `score-social-video` independently evaluates finished videos against measurable release gates.
 - `youtube-research-downloader` downloads and verifies authorized YouTube research media.
 
-The full workflow is:
+## 公开创作的共同目标
 
-```text
-interview → script + structure + shot list + storyboard → user approval → source → produce → score → repair → rescore → deliver
-```
+优先让圈外人愿意停下、一路看得过瘾、看完还想讲给朋友听。围绕这些体验争取自然推荐、破圈和爆款。证据、个性、画面和制作服务于此。事实、原意、合规和用户授权是边界。效果按同平台、同账号、相近题材与观察窗口复盘，不把编辑分数解释为推荐概率。
 
-CutCircuit does not begin production from a topic or URL alone. It first delivers a versioned professional pre-production plan covering the complete script, narrative structure, beat sheet, shot list, storyboard, sound and caption treatment, asset/rights plan, risks, delivery specification, and acceptance gates. Formal media acquisition, TTS, editing, animation, and rendering begin only after the user explicitly approves that plan version.
+| 创作入口 | 读者或观众要得到什么 | 遇到问题先检查哪里 |
+|---|---|---|
+| [公开视频](skills/social-video-packaging/references/breakout.md)和长篇解说 | 第一幕就有看头，中段一直在等结果，结尾值得复述 | 最先让人划走的转场、缺失的兑现和可替代的素材 |
+| [原声切片](skills/local-video-clips/references/editorial.md) | 完整语境里最有感染力的一句、一个动作或一次停顿 | 换入点重听，保留否定、条件、必要提问与原声 |
+| [公众号](skills/wechat-article-studio/references/viral-content-contract.md)和选题竞赛 | 标题让人点开，首屏兑现，后半篇有让人想转给朋友的细节或判断 | 连读两套标题与首屏，再比较中段退出位置和转述理由 |
+| [滑动图文](skills/social-image-posts/references/editorial-visual.md) | 首图有吸引力，翻页有变化，截图后朋友也看得懂 | 试删最弱的一页，核对关键图单独分享是否误导 |
 
-For source-led public videos, CutCircuit includes a reusable commentary template: full-screen real footage, Chinese narration alternating with complete original-audio evidence, failure or uncertainty before the midpoint, delayed visual payoff in the second half, and a horizontal full-bleed hero ending. The template keeps factual entity labels, subtitles, audio continuity, and final-shot composition inside the release gates.
+已有完整稿要求配片或排版，保留原文、语气与互动。需要改写时核对具体授权。局部任务只做指定部分。会员、原声精选和教程按各自承诺交付，不强行套用公开故事的叙事形式。
 
-Ordinary videos target 9.0/10, paid or member content targets 9.5/10, and premium work targets 9.8/10 plus a complete linear watch. CutCircuit reports the real result when a target is not met; it does not weaken quality gates to manufacture a pass.
+## Video workflow
+
+Confirm scope from the request, compare approaches within that scope, and record the production plan. Respect existing authorization including delegated production. Ask only for missing decisions or changes beyond that scope. For public stories, [verify the reviewed copy and inputs](skills/produce-social-video/references/public-preflight.md) before production. Then produce, independently review the actual candidate, repair affected areas, and recheck. The source-led commentary template is one option. Choose the timing of the strongest moment to fit the story.
+
+Ordinary videos target 9.0/10. The 硬核火星人 public profile also requires a separate audience-experience review, full viewing and at least 9.5/10. Paid or member content targets 9.5/10. Premium work requires 9.8/10 and complete linear viewing. Report unverified gates explicitly.
 
 CutCircuit also measures sampled video luminance and a blur/softness proxy alongside black/freeze/silence signals. These metrics are diagnostic rather than automatic style verdicts: nominally-HD or dark cinematic work passes only when faces, machinery, and evidence details remain visibly crisp and legible.
 The probe also reports integrated LUFS and true peak dBTP so a file cannot pass merely because its average/sample volume looks reasonable.
@@ -32,7 +39,7 @@ For `硬核火星人`, CutCircuit records two routing fields in every new produc
 
 ## 自研技能目录 / Original skill collection
 
-本仓库汇总日常研究、写作、图文和视频制作中沉淀的九个自研 skill。可单独安装所需目录；CutCircuit 视频总控不会自动执行公众号发布。现有视频规则和本次汇总的最新修订一起保留。
+本仓库汇总日常研究、写作、图文和视频制作中沉淀的十二个自研 skill。相互引用的技能须安装在同一父目录下；CutCircuit 视频总控不会自动执行公众号发布。现有视频规则和本次汇总的最新修订一起保留。
 
 | Skill | 用途 |
 |---|---|
@@ -45,6 +52,9 @@ For `硬核火星人`, CutCircuit records two routing fields in every new produc
 | [wechat-publish-article](skills/wechat-publish-article/SKILL.md) | 公众号发布包预检、草稿交付与回执 |
 | [social-video-packaging](skills/social-video-packaging/SKILL.md) | 多平台口播、标题、描述与封面设计 |
 | [social-image-posts](skills/social-image-posts/SKILL.md) | 多平台图文、剖面科普与配图包 |
+| [local-video-clips](skills/local-video-clips/SKILL.md) | 原声选段、语境核查、本地粗剪及审核记录 |
+| [longform-evidence-edit](skills/longform-evidence-edit/SKILL.md) | 中长篇中文解说、声音与画面编排 |
+| [wechat-article-selection](skills/wechat-article-selection/SKILL.md) | 指定的选题竞赛、多稿比选和复盘 |
 
 ### 配置与外部依赖
 
@@ -56,7 +66,7 @@ For `硬核火星人`, CutCircuit records two routing fields in every new produc
 
 ## Install
 
-Install the repository as a Codex plugin or copy the desired folders under `skills/` into your Codex skills directory. Restart or open a new Codex session after installation so the skills are discovered.
+Install the repository as a Codex plugin or copy the required sibling folders under `skills/` into your Codex skills directory. Keep the video workflow skills together including `social-video-packaging`. Install `wechat-article-selection` alongside `wechat-article-studio`. Public examples use illustrative material in place of private scripts and analytics. Restart or open a new Codex session after installation so the skills are discovered.
 
 Start with:
 

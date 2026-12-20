@@ -2,28 +2,29 @@
   "schema_version": 2,
   "preproduction": {
     "plan_version": "v1",
+    "copy_mode": "create",
     "status": "approved",
     "approval_statement": "确认 v1，按这版开始制作",
     "artifacts": {
       "plan": "preproduction-plan.md",
-      "script": "preproduction-plan.md#4-完整脚本",
+      "script": "口播.txt",
       "shot_list": "preproduction-plan.md#6-镜头表",
       "storyboard": "preproduction-plan.md#7-分镜"
     }
   },
   "goal": {
-    "purpose": "解释一项科技变化",
-    "viewer_takeaway": "普通观众能够复述核心影响"
+    "purpose": "让圈外人看到一次工业选址中反直觉的取舍，愿意看完并转述",
+    "viewer_takeaway": "最初以为省的是出厂运费，看到反复返厂后才意识到试验等待的代价"
   },
   "audience": {
-    "description": "不了解专业术语的普通关注者",
+    "description": "看过发射或经历过反复返工的人，无需认识火箭编号",
     "knowledge_level": "beginner",
     "likely_confusion": ["人物背景", "专业概念"]
   },
   "editorial": {
-    "topic": "示例科技主题",
-    "viewer_promise": "用三分钟看懂它为什么重要",
-    "thesis": "技术价值取决于它如何改变普通人的选择",
+    "topic": "工厂贴着发射场，为什么还要把火箭运上船",
+    "viewer_promise": "一次近距离返厂和一次跨海运输，解释为什么两种选择都值得",
+    "thesis": "我的判断是反复试验和异地部署算的是两笔账",
     "excluded_topics": ["无关政治争论"],
     "factual_framing": "区分事实、当事人观点和预测"
   },
@@ -37,19 +38,19 @@
   },
   "creative": {
     "program_type": "public_story",
-    "edit_model": "source_led",
-    "opening": "先给结果，再提出普通人的问题",
-    "structure": "背景、证据、解释、影响、结论",
-    "tone": "利落、可信、通俗",
-    "source_narration_balance": "原声作为证据，中文解说负责背景和解释"
+    "edit_model": "narration_led_montage",
+    "opening": "同一家公司，工厂就在发射场旁边，怎么又把火箭装上了驳船？",
+    "structure": "从驳船回到出厂车轮，看到第二次返厂再揭示船要去另一个发射场",
+    "tone": "有锋芒、有惊喜，像给朋友讲一件想不到的事",
+    "source_narration_balance": "中文旁白保留作者的惊讶和判断，实拍对照两次运输"
   },
   "identity": {
-    "intro": "使用既有品牌片头",
-    "captions": "所有语言内容均有同步中文字幕",
+    "intro": "首帧驳船靠岸",
+    "captions": "中文旁白单行字幕，保留的英文对白配同步中英双语字幕",
     "watermark": "使用既有品牌角标",
-    "outro": "使用既有固定片尾",
+    "outro": "故事自然收束",
     "voice": "使用用户批准的中文男声",
-    "music": "克制，所有对白下自动压低",
+    "music": "配乐稳定托住人声，结尾自然收束",
     "cover": "输出平台适配封面"
   },
   "assets_rights": {
@@ -60,7 +61,7 @@
   },
   "deliverables": ["成片", "封面", "标题与简介", "可编辑工程", "质检报告"],
   "acceptance": {
-    "release_target": 9.0,
+    "release_target": 9.5,
     "non_negotiables": ["普通人看得懂", "字幕同步", "人声清楚"],
     "previous_failures_to_avoid": ["缺少背景", "TTS杂音", "字幕延迟"]
   },

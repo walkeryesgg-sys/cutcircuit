@@ -1,4 +1,4 @@
 interface:
   display_name: "CutCircuit"
-  short_description: "Evidence-led video production with a built-in quality loop"
-  default_prompt: "Use $cutcircuit to produce, score, repair, and deliver this video."
+  short_description: "区分原稿配片和授权创作，围绕观看爽感与传播组织制作和审片"
+  default_prompt: "使用 $cutcircuit，区分原稿配片和授权创作，围绕观看爽感与传播组织制作和审片。"

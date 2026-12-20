@@ -1,0 +1,65 @@
+/* 1080x1920 member portrait layout. Embed actual Regular/Semibold/English fonts
+   in the project; supply timed content through the owning renderer. */
+.member-portrait {
+  --navy: #101722;
+  --warm-white: #F5F3EE;
+  --warm-gold: #C7AB76;
+  --metadata: #BAC4D0;
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--navy);
+  color: var(--warm-white);
+}
+.member-portrait *, .member-portrait *::before, .member-portrait *::after {
+  box-sizing: border-box;
+}
+.member-portrait p { margin: 0; }
+.member-portrait .brand {
+  position: absolute; left: 64px; top: 92px;
+  font: 32px/44px Regular, sans-serif; color: var(--warm-gold);
+}
+.member-portrait .title {
+  position: absolute; left: 64px; right: 64px; top: 168px;
+  font: 62px/82px Semibold, sans-serif;
+}
+.member-portrait .context {
+  position: absolute; left: 64px; right: 64px;
+  font: 32px/44px Regular, sans-serif; color: var(--metadata);
+}
+.member-portrait .time-place { top: 288px; }
+.member-portrait .speaker-context { top: 334px; }
+.member-portrait .takeaway {
+  position: absolute; left: 64px; right: 64px; bottom: 1408px;
+  font: 44px/60px Semibold, sans-serif; letter-spacing: .5px;
+  white-space: normal; word-break: normal; overflow-wrap: normal;
+  line-break: strict;
+}
+.member-portrait .takeaway-label {
+  display: inline; white-space: normal; color: var(--warm-gold);
+}
+.member-portrait .source-picture {
+  position: absolute; left: 0; top: 536px; width: 1080px;
+  height: 607.5px; object-fit: contain;
+}
+.member-portrait .caption {
+  position: absolute; left: 64px; top: 1208px; width: 952px;
+  color: #FFFFFF; text-align: center;
+}
+.member-portrait .zh {
+  display: block; font: 50px/76px Regular, sans-serif;
+  white-space: pre-line;
+}
+.member-portrait .en {
+  display: block; font: 36px/48px English, sans-serif;
+  white-space: pre-line; max-width: 920px; margin: 24px auto 0;
+}
+.member-portrait .credit {
+  position: absolute; left: 64px; top: 1702px;
+  font: 24px/34px Regular, sans-serif; color: var(--metadata);
+}
+.member-portrait .watermark {
+  position: absolute; right: 64px; top: 1700px;
+  width: 224px; height: 58px; object-fit: contain;
+}
